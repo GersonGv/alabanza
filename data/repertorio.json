@@ -1,6 +1,6 @@
 {
   "app": "repertorio-alabanza",
-  "exportedAt": "2026-11-25T00:00:00.000Z",
+  "exportedAt": "2026-12-01T12:00:00.000Z",
   "songs": {
     "s_cristo-nuestra-gloria": {
       "artist": "Gracia Soberana Música feat. Jonathan & Sarah Jerez (David Zimmer, Nathan Stiff)",
@@ -461,6 +461,62 @@
       "timeSig": "6/8",
       "title": "Venid, glorificad a Dios",
       "updatedAt": "2026-11-25T00:00:00.000Z"
+    },
+    "s_te-doy-gracias": {
+      "title": "Te doy gracias",
+      "artist": "Jonathan & Sarah Jerez",
+      "key": "Eb",
+      "bpm": 78,
+      "timeSig": "4/4",
+      "themes": [
+        "gratitud",
+        "acción de gracias",
+        "bondad de Dios"
+      ],
+      "lyrics": "",
+      "notes": "Álbum Periscopio (2017), 5:28. Tono Mi♭ según Multitracks (Tunebat lo analiza como La♭). 78 bpm.",
+      "link": "https://tunebat.com/Info/Te-Doy-Gracias-Jonathan-Sarah-Jerez/0hvmRrUysvv5KEQEoODsQA",
+      "createdAt": "2026-12-01T12:00:00.000Z",
+      "cover": "data/covers/periscopio.jpg",
+      "updatedAt": "2026-12-01T12:00:00.000Z"
+    },
+    "s_senor-mi-redentor-y-roca": {
+      "title": "Señor, mi Redentor y Roca",
+      "artist": "Gracia Soberana Música feat. Jonathan & Sarah Jerez",
+      "key": "D",
+      "bpm": 64,
+      "timeSig": "4/4",
+      "themes": [
+        "Cristo redentor",
+        "Dios nuestra roca",
+        "refugio",
+        "salvación"
+      ],
+      "lyrics": "",
+      "notes": "Versión en español de \"O Lord, My Rock and My Redeemer\", álbum En Ti Esperamos (2022), 4:13. Tono Re y 64 bpm según la hoja oficial de Gracia Soberana (la original en inglés está en Fa).",
+      "link": "https://sovereigngracemusic.s3.amazonaws.com/wp-content/uploads/20230821175407/sen%CC%83or_mi_redentor_y_roca-acu%CC%81stica-rec_d-chart.pdf",
+      "createdAt": "2026-12-01T12:00:00.000Z",
+      "cover": "data/covers/en-ti-esperamos.jpg",
+      "updatedAt": "2026-12-01T12:00:00.000Z"
+    },
+    "s_lavada-por-siempre": {
+      "title": "Lavada por siempre",
+      "artist": "Adoración La IBI (Michael W. Smith, Michael Farren)",
+      "key": "A",
+      "bpm": 74,
+      "timeSig": "4/4",
+      "themes": [
+        "la sangre de Cristo",
+        "perdón",
+        "limpieza del pecado",
+        "redención"
+      ],
+      "lyrics": "",
+      "notes": "Álbum Miraré al Rey (2023), 5:50. Tono La, 74 bpm. Pistas también en La♭ y Si♭. Acordes base: D, A, E, Bm7.",
+      "link": "https://www.multitracks.com/songs/Adoracion-La-IBI/Mirare-Al-Rey/Lavada-Por-Siempre/",
+      "createdAt": "2026-12-01T12:00:00.000Z",
+      "cover": "data/covers/mirare-al-rey.jpg",
+      "updatedAt": "2026-12-01T12:00:00.000Z"
     }
   },
   "services": {
@@ -554,6 +610,19 @@
       ],
       "type": "domingo",
       "updatedAt": "2026-11-25T00:00:00.000Z"
+    },
+    "v_2026-10-11-domingo": {
+      "date": "2026-10-11",
+      "type": "domingo",
+      "name": "",
+      "notes": "",
+      "songIds": [
+        "s_el-dios-que-adoramos",
+        "s_te-doy-gracias",
+        "s_senor-mi-redentor-y-roca",
+        "s_lavada-por-siempre"
+      ],
+      "updatedAt": "2026-12-01T12:00:00.000Z"
     }
   }
 }
