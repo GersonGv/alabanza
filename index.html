@@ -282,6 +282,15 @@ textarea.input{resize:vertical}
 .chosen li .num{font-family:var(--mono);font-size:11px;color:var(--faint);width:18px;text-align:right}
 .icon{background:none;border:0;cursor:pointer;color:var(--muted);padding:3px 6px;border-radius:4px;font-size:14px;line-height:1}
 .icon:hover{color:var(--ink);background:var(--surface-2)}
+.icon.close{width:44px;height:44px;flex:none;display:inline-flex;align-items:center;justify-content:center;font-size:20px;border-radius:50%;background:var(--surface-2);border:1px solid var(--line);color:var(--ink);margin:-4px -4px 0 0}
+.setlist .lk{display:flex;gap:12px;flex:none}
+.setlist .lk:empty{display:none}
+.setlist .lk .chordlink{padding:4px 0}
+@media (max-width:600px){
+  .setlist li{flex-wrap:wrap;row-gap:2px;align-items:flex-start}
+  .setlist button{white-space:normal;overflow:visible;line-height:1.35}
+  .setlist .lk{flex-basis:100%;padding-left:24px;gap:18px}
+}
 .preview{display:flex;flex-direction:column;gap:8px}
 .preview .pv{background:var(--surface-2);border:1px solid var(--line);border-radius:var(--r);padding:9px 12px;font-size:13.5px}
 .new{font-size:10px;font-weight:700;color:var(--special);text-transform:uppercase;letter-spacing:.07em}
@@ -668,7 +677,7 @@ function svcCard(s) {
     <div style="min-width:0">
       <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><span class="pill ${esc(s.type)}">${esc(TYPES[s.type] || s.type)}</span>${s.name ? `<h3>${esc(s.name)}</h3>` : ""}${s.date > TODAY ? `<span class="tag">Próximo</span>` : ""}</div>
       <div class="orderbar">Orden del servicio</div>
-      <ol class="setlist">${(s.songIds || []).map(id => { const so = S.songs.get(id); return so ? `<li><button type="button" data-song="${esc(id)}">${esc(so.title)}</button>${so.key ? `<span class="mk">${esc(keyLabel(so.key))}</span>` : ""}${safeUrl(so.youtube) ? `<a class="chordlink" href="${esc(so.youtube)}" target="_blank" rel="noopener" title="Ver ${esc(so.title)} en YouTube">▶ Video</a>` : ""}${safeUrl(so.chords) ? `<a class="chordlink" href="${esc(so.chords)}" target="_blank" rel="noopener" title="Abrir los acordes de ${esc(so.title)}">Acordes ↗</a>` : ""}</li>` : `<li><span style="color:var(--muted)">(canción eliminada)</span></li>`; }).join("") || `<li style="color:var(--muted)">Sin canciones</li>`}</ol>
+      <ol class="setlist">${(s.songIds || []).map(id => { const so = S.songs.get(id); return so ? `<li><button type="button" data-song="${esc(id)}">${esc(so.title)}</button>${so.key ? `<span class="mk">${esc(keyLabel(so.key))}</span>` : ""}<span class="lk">${safeUrl(so.youtube) ? `<a class="chordlink" href="${esc(so.youtube)}" target="_blank" rel="noopener" title="Ver ${esc(so.title)} en YouTube">▶ Video</a>` : ""}${safeUrl(so.chords) ? `<a class="chordlink" href="${esc(so.chords)}" target="_blank" rel="noopener" title="Abrir los acordes de ${esc(so.title)}">Acordes ↗</a>` : ""}</span></li>` : `<li><span style="color:var(--muted)">(canción eliminada)</span></li>`; }).join("") || `<li style="color:var(--muted)">Sin canciones</li>`}</ol>
       ${s.notes ? `<p class="status" style="margin:8px 0 0">${esc(s.notes)}</p>` : ""}
     </div>
     <div class="actions"><button class="btn ghost sm" type="button" data-editsvc="${esc(s.id)}">Editar</button></div>
@@ -700,11 +709,22 @@ function renderAll() {
 // ---------- modal ----------
 function openModal(html, onMount) {
   const root = $("#modalRoot");
+  if (!root.innerHTML && !modalPushed) { try { history.pushState({ repModal: 1 }, ""); modalPushed = true; } catch {} }
   root.innerHTML = `<div class="overlay" data-close="1"><div class="panel" role="dialog" aria-modal="true">${html}</div></div>`;
   const panel = $(".panel", root); onMount && onMount(panel);
   const f = panel.querySelector("input,textarea,button"); f && f.focus();
 }
-const closeModal = () => { $("#modalRoot").innerHTML = ""; };
+// The open drawer takes one history entry, so the phone's back button closes it.
+let modalPushed = false, afterClose = null;
+function closeModal(then) {
+  $("#modalRoot").innerHTML = "";
+  if (modalPushed) { modalPushed = false; afterClose = then || null; history.back(); }
+  else if (then) then();
+}
+addEventListener("popstate", () => {
+  if (modalPushed) { modalPushed = false; $("#modalRoot").innerHTML = ""; }
+  if (afterClose) { const f = afterClose; afterClose = null; f(); }
+});
 document.addEventListener("keydown", e => { if (e.key === "Escape" && $("#modalRoot").innerHTML) closeModal(); });
 $("#modalRoot").addEventListener("click", e => { if (e.target.dataset.close) closeModal(); });
 
@@ -714,7 +734,7 @@ function openSong(id) {
   const s = S.songs.get(id); if (!s) return;
   const hist = stats.get(id) || [];
   openModal(`
-    <div class="panelhead"><div style="display:flex;gap:14px;min-width:0">${art(s, "big")}<div style="min-width:0"><div class="eyebrow">${esc(s.artist || "Canción")}</div><h1 style="font-size:24px;margin-top:4px">${esc(s.title)}</h1></div></div><button class="icon" type="button" data-close="1" aria-label="Cerrar">✕</button></div>
+    <div class="panelhead"><div style="display:flex;gap:14px;min-width:0">${art(s, "big")}<div style="min-width:0"><div class="eyebrow">${esc(s.artist || "Canción")}</div><h1 style="font-size:24px;margin-top:4px">${esc(s.title)}</h1></div></div><button class="icon close" type="button" data-close="1" aria-label="Cerrar">✕</button></div>
     <div class="meta">${keyBadge(s.key)}${tempoEl(+s.bpm)}${s.timeSig ? `<span class="tag">${esc(s.timeSig)}</span>` : ""}${(s.themes || []).map(t => `<span class="tag">${esc(t)}</span>`).join("")}</div>
     ${safeUrl(s.chords) || safeUrl(s.youtube) || safeUrl(s.link) ? `<div class="linkrow">${safeUrl(s.chords) ? `<a class="btn primary" href="${esc(s.chords)}" target="_blank" rel="noopener">Ver acordes ↗</a>` : ""}${safeUrl(s.youtube) ? `<a class="btn" href="${esc(s.youtube)}" target="_blank" rel="noopener">▶ Ver en YouTube</a>` : ""}${safeUrl(s.link) ? `<a class="btn" href="${esc(s.link)}" target="_blank" rel="noopener">${safeUrl(s.youtube) ? "Ficha de la canción ↗" : "Escuchar referencia ↗"}</a>` : ""}</div>` : ""}
     ${s.notes ? `<div class="note" style="margin-bottom:14px"><b style="color:var(--ink)">Notas:</b> ${esc(s.notes)}</div>` : ""}
@@ -730,7 +750,7 @@ function openSong(id) {
 function editSong(id, preset = {}) {
   const s = id ? S.songs.get(id) : { title: "", ...preset };
   openModal(`
-    <div class="panelhead"><h2>${id ? "Editar canción" : "Nueva canción"}</h2><button class="icon" type="button" data-close="1" aria-label="Cerrar">✕</button></div>
+    <div class="panelhead"><h2>${id ? "Editar canción" : "Nueva canción"}</h2><button class="icon close" type="button" data-close="1" aria-label="Cerrar">✕</button></div>
     <form class="form" id="songForm">
       <div class="field"><label for="sTitle">Título</label><input class="input" id="sTitle" required value="${esc(s.title)}"></div>
       <div class="field"><label for="sArtist">Artista / autor</label><input class="input" id="sArtist" value="${esc(s.artist || "")}"></div>
@@ -802,7 +822,7 @@ function editService(id, presetSongs = [], presetType) {
   const st = { date: sv?.date || nextServiceDate(presetType), type: sv?.type || presetType || "", name: sv?.name || "", notes: sv?.notes || "", songIds: [...(sv?.songIds || presetSongs)] };
   if (!st.type) st.type = typeForDate(st.date);
   openModal(`
-    <div class="panelhead"><h2>${id ? "Editar servicio" : "Nuevo servicio"}</h2><button class="icon" type="button" data-close="1" aria-label="Cerrar">✕</button></div>
+    <div class="panelhead"><h2>${id ? "Editar servicio" : "Nuevo servicio"}</h2><button class="icon close" type="button" data-close="1" aria-label="Cerrar">✕</button></div>
     <form class="form" id="svcForm">
       <div class="grid2">
         <div class="field"><label for="vDate">Fecha</label><input class="input" id="vDate" type="date" required value="${esc(st.date)}"></div>
@@ -855,7 +875,7 @@ function editService(id, presetSongs = [], presetType) {
       e.preventDefault();
       const data = { date: $("#vDate", p).value, type: $("#vType", p).value, name: $("#vName", p).value.trim(), notes: $("#vNotes", p).value.trim(), songIds: st.songIds, updatedAt: new Date().toISOString() };
       if (!data.date) return;
-      try { await save("services/" + (id || newId("v_")), data); closeModal(); toast("Servicio guardado"); location.hash = "#servicios"; } catch {}
+      try { await save("services/" + (id || newId("v_")), data); closeModal(() => { toast("Servicio guardado"); location.hash = "#servicios"; }); } catch {}
     };
     if (id) $("#vDel", p).onclick = () => {
       $("#vConfirm", p).innerHTML = `<div class="confirm">¿Eliminar este servicio? Las canciones se quedan en el repertorio.<span style="flex:1"></span><button class="btn sm" type="button" id="cNo">No</button><button class="btn sm danger" type="button" id="cYes" style="background:var(--danger);color:var(--surface)">Sí, eliminar</button></div>`;
@@ -918,7 +938,7 @@ function parseImport(text) {
 }
 function openImport() {
   openModal(`
-    <div class="panelhead"><div><div class="eyebrow">Importar</div><h2>Pegar lista de servicios</h2></div><button class="icon" type="button" data-close="1" aria-label="Cerrar">✕</button></div>
+    <div class="panelhead"><div><div class="eyebrow">Importar</div><h2>Pegar lista de servicios</h2></div><button class="icon close" type="button" data-close="1" aria-label="Cerrar">✕</button></div>
     <p class="lede" style="margin:0 0 12px">Escribe una línea con la fecha y debajo las canciones. Si la línea dice “miércoles”, “domingo” o el nombre del evento, se usa; si no, se deduce por el día. Puedes añadir tono y tempo entre paréntesis o después de un guion.</p>
     <div class="field"><label for="imText">Lista</label><textarea class="input" id="imText" rows="12" style="font-family:var(--mono);font-size:13px" placeholder="Domingo 15/11/2026
 1. Cuán grande es Él (G, 70)
@@ -960,7 +980,7 @@ Vigilia 31/10/2026
             const ex = S.services.find(x => x.date === sv.date && x.type === sv.type);
             await save("services/" + (ex?.id || newId("v_")), { date: sv.date, type: sv.type, name: sv.name || ex?.name || "", notes: ex?.notes || "", songIds: ids, updatedAt: new Date().toISOString() });
           }
-          closeModal(); toast("Lista importada"); location.hash = "#servicios";
+          closeModal(() => { toast("Lista importada"); location.hash = "#servicios"; });
         } catch { e.target.disabled = false; e.target.textContent = "Guardar todo"; }
       };
     };
