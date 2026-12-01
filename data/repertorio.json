@@ -1,6 +1,6 @@
 {
   "app": "repertorio-alabanza",
-  "exportedAt": "2026-12-01T19:00:00.000Z",
+  "exportedAt": "2026-12-01T20:00:00.000Z",
   "songs": {
     "s_cristo-nuestra-gloria": {
       "artist": "Gracia Soberana Música feat. Jonathan & Sarah Jerez (David Zimmer, Nathan Stiff)",
@@ -247,7 +247,8 @@
       ],
       "timeSig": "4/4",
       "title": "Mi alma te canta",
-      "updatedAt": "2026-11-25T00:00:00.000Z"
+      "updatedAt": "2026-12-01T20:00:00.000Z",
+      "chords": "https://drive.google.com/file/d/1IhpXA-OSy6XUHmq5uEN1M7GwVfyO3ypn/view?usp=drivesdk"
     },
     "s_mi-esperanza-esta-en-jesus": {
       "artist": "Jonathan & Sarah Jerez",
@@ -587,7 +588,8 @@
       "link": "https://tunebat.com/Info/Dulce-Refugio-Danilo-Montero/4F8SqY5AxxIydkDBsCE6IT",
       "lyrics": "",
       "createdAt": "2026-12-01T13:00:00.000Z",
-      "updatedAt": "2026-12-01T13:00:00.000Z"
+      "updatedAt": "2026-12-01T20:00:00.000Z",
+      "chords": "https://drive.google.com/file/d/1gbBbc4epn1ayiMVLj6WqeWMj9B01ZgqZ/view?usp=drivesdk"
     },
     "s_yahweh": {
       "title": "Yahweh",
@@ -813,7 +815,8 @@
       "cover": "data/covers/el-dios-que-adoramos.jpg",
       "lyrics": "",
       "createdAt": "2026-12-01T18:00:00.000Z",
-      "updatedAt": "2026-12-01T18:00:00.000Z"
+      "updatedAt": "2026-12-01T20:00:00.000Z",
+      "chords": "https://drive.google.com/file/d/1BZPil_jGEMPcBg0rkaaucuq4_jMZTv-T/view?usp=drivesdk"
     },
     "s_contempla-a-dios": {
       "title": "Contempla a Dios",
@@ -868,7 +871,8 @@
       "notes": "Medley del villancico \"Al mundo paz\" con \"Hay libertad\". EP Celebremos el Gran Regalo (2016), 4:06. Tono Re (confirmado por el equipo), 108 bpm (Multitracks, SongBPM y Tunebat; Chordify y Shazam dan 107). Acordes base: D, G, Bm, A.",
       "link": "https://www.multitracks.com/songs/Adoracion-La-IBI/Celebremos-El-Gran-Regalo/Al-Mundo-Paz-Hay-Libertad/",
       "createdAt": "2026-12-01T19:00:00.000Z",
-      "updatedAt": "2026-12-01T19:00:00.000Z"
+      "updatedAt": "2026-12-01T20:00:00.000Z",
+      "chords": "https://drive.google.com/file/d/1VdbbsYjW_LCsq_8hN6XvNsf4mlkC2IYy/view?usp=drivesdk"
     }
   },
   "services": {

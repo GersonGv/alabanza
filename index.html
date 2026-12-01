@@ -106,6 +106,10 @@ h3{font-size:15px}
 .btn{display:inline-flex;align-items:center;gap:7px;border:1px solid #D7D8DB;background:var(--surface);padding:6px 13px;border-radius:5px;font-weight:600;font-size:13.5px;color:var(--ink-2);cursor:pointer;white-space:nowrap}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .btn{border-color:#343945}}
 :root[data-theme="dark"] .btn{border-color:#343945}
+a.btn{text-decoration:none}
+.linkrow{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 14px}
+.chordlink{font-size:12px;font-weight:600;color:var(--accent-strong);text-decoration:none;white-space:nowrap;flex:none}
+.chordlink:hover{text-decoration:underline}
 .btn:hover{background:var(--surface-2);border-color:var(--faint)}
 .btn.primary{background:var(--accent-strong);border-color:var(--accent-strong);color:#fff}
 .btn.primary:hover{background:#445F24;border-color:#445F24}
@@ -664,7 +668,7 @@ function svcCard(s) {
     <div style="min-width:0">
       <div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap"><span class="pill ${esc(s.type)}">${esc(TYPES[s.type] || s.type)}</span>${s.name ? `<h3>${esc(s.name)}</h3>` : ""}${s.date > TODAY ? `<span class="tag">Próximo</span>` : ""}</div>
       <div class="orderbar">Orden del servicio</div>
-      <ol class="setlist">${(s.songIds || []).map(id => { const so = S.songs.get(id); return so ? `<li><button type="button" data-song="${esc(id)}">${esc(so.title)}</button>${so.key ? `<span class="mk">${esc(keyLabel(so.key))}</span>` : ""}</li>` : `<li><span style="color:var(--muted)">(canción eliminada)</span></li>`; }).join("") || `<li style="color:var(--muted)">Sin canciones</li>`}</ol>
+      <ol class="setlist">${(s.songIds || []).map(id => { const so = S.songs.get(id); return so ? `<li><button type="button" data-song="${esc(id)}">${esc(so.title)}</button>${so.key ? `<span class="mk">${esc(keyLabel(so.key))}</span>` : ""}${safeUrl(so.chords) ? `<a class="chordlink" href="${esc(so.chords)}" target="_blank" rel="noopener" title="Abrir los acordes de ${esc(so.title)}">Acordes ↗</a>` : ""}</li>` : `<li><span style="color:var(--muted)">(canción eliminada)</span></li>`; }).join("") || `<li style="color:var(--muted)">Sin canciones</li>`}</ol>
       ${s.notes ? `<p class="status" style="margin:8px 0 0">${esc(s.notes)}</p>` : ""}
     </div>
     <div class="actions"><button class="btn ghost sm" type="button" data-editsvc="${esc(s.id)}">Editar</button></div>
@@ -704,6 +708,7 @@ const closeModal = () => { $("#modalRoot").innerHTML = ""; };
 document.addEventListener("keydown", e => { if (e.key === "Escape" && $("#modalRoot").innerHTML) closeModal(); });
 $("#modalRoot").addEventListener("click", e => { if (e.target.dataset.close) closeModal(); });
 
+const safeUrl = u => /^https?:\/\//i.test(u || "") ? u : "";
 // Song detail
 function openSong(id) {
   const s = S.songs.get(id); if (!s) return;
@@ -711,7 +716,7 @@ function openSong(id) {
   openModal(`
     <div class="panelhead"><div style="display:flex;gap:14px;min-width:0">${art(s, "big")}<div style="min-width:0"><div class="eyebrow">${esc(s.artist || "Canción")}</div><h1 style="font-size:24px;margin-top:4px">${esc(s.title)}</h1></div></div><button class="icon" type="button" data-close="1" aria-label="Cerrar">✕</button></div>
     <div class="meta">${keyBadge(s.key)}${tempoEl(+s.bpm)}${s.timeSig ? `<span class="tag">${esc(s.timeSig)}</span>` : ""}${(s.themes || []).map(t => `<span class="tag">${esc(t)}</span>`).join("")}</div>
-    ${s.link ? `<p style="margin:0 0 12px"><a href="${/^https?:\/\//i.test(s.link) ? esc(s.link) : "#"}" target="_blank" rel="noopener">Escuchar referencia ↗</a></p>` : ""}
+    ${safeUrl(s.chords) || safeUrl(s.link) ? `<div class="linkrow">${safeUrl(s.chords) ? `<a class="btn primary" href="${esc(s.chords)}" target="_blank" rel="noopener">Ver acordes ↗</a>` : ""}${safeUrl(s.link) ? `<a class="btn" href="${esc(s.link)}" target="_blank" rel="noopener">Escuchar referencia ↗</a>` : ""}</div>` : ""}
     ${s.notes ? `<div class="note" style="margin-bottom:14px"><b style="color:var(--ink)">Notas:</b> ${esc(s.notes)}</div>` : ""}
     <h3 style="margin:18px 0 8px">Letra</h3>
     ${s.lyrics ? `<pre class="lyrics">${esc(s.lyrics)}</pre>` : `<p class="status">Sin letra guardada. Edita la canción para agregarla.</p>`}
@@ -737,6 +742,7 @@ function editSong(id, preset = {}) {
       <div class="field"><label for="sThemes">Temas (separados por coma)</label><input class="input" id="sThemes" value="${esc((s.themes || []).join(", "))}" placeholder="gracia, cruz, fidelidad, adoración"></div>
       <div class="field"><label for="sLyrics">Letra</label><textarea class="input" id="sLyrics" rows="12">${esc(s.lyrics || "")}</textarea></div>
       <div class="field"><label for="sNotes">Notas (arreglo, quién la dirige, capo…)</label><textarea class="input" id="sNotes" rows="2">${esc(s.notes || "")}</textarea></div>
+      <div class="field"><label for="sChords">Enlace a los acordes (Google Drive, PDF…)</label><input class="input" id="sChords" type="url" value="${esc(s.chords || "")}" placeholder="https://drive.google.com/…"></div>
       <div class="field"><label for="sLink">Enlace de referencia (YouTube, Spotify…)</label><input class="input" id="sLink" type="url" value="${esc(s.link || "")}" placeholder="https://"></div>
       <div id="aiThemeBox"></div>
       <div class="formactions">
@@ -750,9 +756,10 @@ function editSong(id, preset = {}) {
       const dup = [...S.songs.values()].find(x => x.id !== id && norm(x.title) === norm(title));
       if (dup) { toast(`Ya existe “${dup.title}” en el repertorio.`); return; }
       const data = { title, artist: $("#sArtist", p).value.trim(), key: $("#sKey", p).value, bpm: +$("#sBpm", p).value || null, timeSig: $("#sSig", p).value,
-        themes: $("#sThemes", p).value.split(",").map(t => t.trim()).filter(Boolean), lyrics: $("#sLyrics", p).value.replace(/\s+$/, ""), notes: $("#sNotes", p).value.trim(), link: $("#sLink", p).value.trim(),
+        themes: $("#sThemes", p).value.split(",").map(t => t.trim()).filter(Boolean), lyrics: $("#sLyrics", p).value.replace(/\s+$/, ""), notes: $("#sNotes", p).value.trim(), link: $("#sLink", p).value.trim(), chords: $("#sChords", p).value.trim(),
         createdAt: s.createdAt || new Date().toISOString(), updatedAt: new Date().toISOString() };
       const sid = id || newId("s_");
+      if (id) { const { id: _omit, ...prev } = s; Object.keys(data).forEach(k => delete prev[k]); Object.assign(data, prev, { ...data }); }
       try { await save("songs/" + sid, data); toast(id ? "Canción guardada" : "Canción agregada"); openSong(sid); } catch {}
     };
     $("#sAi", p).onclick = () => suggestThemes(p);
