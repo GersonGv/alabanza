@@ -1,6 +1,6 @@
 {
   "app": "repertorio-alabanza",
-  "exportedAt": "2026-12-01T13:00:00.000Z",
+  "exportedAt": "2026-12-01T14:00:00.000Z",
   "songs": {
     "s_cristo-nuestra-gloria": {
       "artist": "Gracia Soberana Música feat. Jonathan & Sarah Jerez (David Zimmer, Nathan Stiff)",
@@ -557,7 +557,7 @@
     "s_gracias-marcos-witt": {
       "title": "Gracias",
       "artist": "Marcos Witt",
-      "key": "",
+      "key": "G",
       "bpm": null,
       "timeSig": "4/4",
       "themes": [
@@ -565,11 +565,11 @@
         "acción de gracias",
         "amor de Dios"
       ],
-      "notes": "Tonalidad y tempo SIN CONFIRMAR: las fuentes no coinciden (Sol menor / Si♭ / Si; entre 60 y 125 bpm según la versión). Hay grabaciones en Venció (1996), en el 25 Concierto Conmemorativo y un medley \"Gracias / Tu fidelidad\" con Un Corazón. Anota aquí el tono en que la canta el equipo. Temas deducidos del título.",
+      "notes": "El equipo la canta en Sol. Las fuentes no coinciden sobre el tono original (Sol menor / Si♭ / Si) ni el tempo (60–125 bpm según la versión). Hay grabaciones en Venció (1996), en el 25 Concierto Conmemorativo y un medley \"Gracias / Tu fidelidad\" con Un Corazón. Temas deducidos del título.",
       "link": "https://songbpm.com/@marcos-witt/gracias-NUz5tSp8qI",
       "lyrics": "",
       "createdAt": "2026-12-01T13:00:00.000Z",
-      "updatedAt": "2026-12-01T13:00:00.000Z"
+      "updatedAt": "2026-12-01T14:00:00.000Z"
     },
     "s_dulce-refugio": {
       "title": "Dulce refugio",
@@ -588,6 +588,63 @@
       "lyrics": "",
       "createdAt": "2026-12-01T13:00:00.000Z",
       "updatedAt": "2026-12-01T13:00:00.000Z"
+    },
+    "s_yahweh": {
+      "title": "Yahweh",
+      "artist": "Adoración La IBI & Gracia Soberana Música (Jonathan Jerez)",
+      "key": "Gb",
+      "bpm": 84,
+      "timeSig": "4/4",
+      "themes": [
+        "el nombre de Dios",
+        "Dios eterno",
+        "fidelidad de Dios",
+        "adoración"
+      ],
+      "notes": "Letra y música de Jonathan Jerez. Álbum El Dios que adoramos, 7:02. Tono Sol♭/Fa♯, 84 bpm (Multitracks). Hay pistas guía en Re. Temas deducidos del título.",
+      "link": "https://www.multitracks.com/songs/Adoracion-La-IBI/El-Dios-Que-Adoramos/Yahweh/",
+      "cover": "data/covers/el-dios-que-adoramos.jpg",
+      "lyrics": "",
+      "createdAt": "2026-12-01T14:00:00.000Z",
+      "updatedAt": "2026-12-01T14:00:00.000Z"
+    },
+    "s_mirare-al-rey": {
+      "title": "Miraré al Rey",
+      "artist": "Adoración La IBI",
+      "key": "Gb",
+      "bpm": 104,
+      "timeSig": "4/4",
+      "themes": [
+        "contemplar a Cristo",
+        "Cristo Rey",
+        "esperanza del cielo",
+        "fe"
+      ],
+      "notes": "Canción título del álbum Miraré al Rey (2023), 4:34. Tono Sol♭ (Fa♯), 104 bpm (Multitracks). Temas deducidos del título.",
+      "link": "https://www.multitracks.com/songs/Adoracion-La-IBI/Mirare-Al-Rey/Mirare-Al-Rey/overview/",
+      "cover": "data/covers/mirare-al-rey.jpg",
+      "lyrics": "",
+      "createdAt": "2026-12-01T14:00:00.000Z",
+      "updatedAt": "2026-12-01T14:00:00.000Z"
+    },
+    "s_gracia-y-paz": {
+      "title": "Gracia y paz",
+      "artist": "Adoración La IBI & Gracia Soberana Música",
+      "key": "B",
+      "bpm": 124,
+      "timeSig": "4/4",
+      "themes": [
+        "gracia",
+        "paz con Dios",
+        "evangelio",
+        "celebración"
+      ],
+      "notes": "Álbum La Salvación es del Señor (en vivo, 2014), 5:34. Tono Si, 124 bpm; coinciden Tunebat, SongBPM y Multitracks. Temas deducidos del título.",
+      "link": "https://tunebat.com/Info/Gracia-y-paz-La-IBI-Sovereign-Grace-Music/2U7yfw0b2UjvorqLHL61KJ",
+      "cover": "data/covers/la-salvacion-es-del-senor.jpg",
+      "lyrics": "",
+      "createdAt": "2026-12-01T14:00:00.000Z",
+      "updatedAt": "2026-12-01T14:00:00.000Z"
     }
   },
   "services": {
@@ -707,6 +764,19 @@
         "s_dulce-refugio"
       ],
       "updatedAt": "2026-12-01T13:00:00.000Z"
+    },
+    "v_2026-09-27-domingo": {
+      "date": "2026-09-27",
+      "type": "domingo",
+      "name": "",
+      "notes": "",
+      "songIds": [
+        "s_yahweh",
+        "s_mirare-al-rey",
+        "s_venid-glorificad-a-dios",
+        "s_gracia-y-paz"
+      ],
+      "updatedAt": "2026-12-01T14:00:00.000Z"
     }
   }
 }
