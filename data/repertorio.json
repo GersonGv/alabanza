@@ -1,6 +1,6 @@
 {
   "app": "repertorio-alabanza",
-  "exportedAt": "2026-12-01T14:00:00.000Z",
+  "exportedAt": "2026-12-01T15:00:00.000Z",
   "songs": {
     "s_cristo-nuestra-gloria": {
       "artist": "Gracia Soberana Música feat. Jonathan & Sarah Jerez (David Zimmer, Nathan Stiff)",
@@ -645,6 +645,44 @@
       "lyrics": "",
       "createdAt": "2026-12-01T14:00:00.000Z",
       "updatedAt": "2026-12-01T14:00:00.000Z"
+    },
+    "s_castillo-fuerte": {
+      "title": "Castillo fuerte",
+      "artist": "Adoración La IBI & Gracia Soberana Música",
+      "key": "E",
+      "bpm": 130,
+      "timeSig": "4/4",
+      "themes": [
+        "Dios nuestra fortaleza",
+        "refugio",
+        "soberanía de Dios",
+        "alabanza"
+      ],
+      "notes": "Álbum El Dios que adoramos (en vivo), 3:36. Tono Mi, 130 bpm (Multitracks y Chordify coinciden). No confundir con el sencillo \"Castillo fuerte es nuestro Dios\" de La IBI (2017, en Si y 6/8). Temas deducidos del título.",
+      "link": "https://www.multitracks.com/songs/La-IBI-And-Sovereign-Grace-Music/El-Dios-Que-Adoramos/Castillo-Fuerte/",
+      "cover": "data/covers/el-dios-que-adoramos.jpg",
+      "lyrics": "",
+      "createdAt": "2026-12-01T15:00:00.000Z",
+      "updatedAt": "2026-12-01T15:00:00.000Z"
+    },
+    "s_dios-poderoso": {
+      "title": "Dios poderoso",
+      "artist": "Adoración La IBI & Gracia Soberana Música",
+      "key": "Bb",
+      "bpm": 116,
+      "timeSig": "4/4",
+      "themes": [
+        "poder de Dios",
+        "grandeza de Dios",
+        "alabanza",
+        "celebración"
+      ],
+      "notes": "Álbum La Salvación es del Señor (2014), 4:57. Tono Si♭, 116 bpm; coinciden Multitracks y Songdata. Acordes base: B♭, Dm, F, Gm. Temas deducidos del título.",
+      "link": "https://www.multitracks.com/songs/La-IBI-And-Sovereign-Grace-Music/La-Salvaci%C3%B3n-es-del-Se%C3%B1or/Dios-poderoso/",
+      "cover": "data/covers/la-salvacion-es-del-senor.jpg",
+      "lyrics": "",
+      "createdAt": "2026-12-01T15:00:00.000Z",
+      "updatedAt": "2026-12-01T15:00:00.000Z"
     }
   },
   "services": {
@@ -777,6 +815,19 @@
         "s_gracia-y-paz"
       ],
       "updatedAt": "2026-12-01T14:00:00.000Z"
+    },
+    "v_2026-09-20-domingo": {
+      "date": "2026-09-20",
+      "type": "domingo",
+      "name": "",
+      "notes": "",
+      "songIds": [
+        "s_castillo-fuerte",
+        "s_dios-poderoso",
+        "s_jesucristo-basta",
+        "s_el-digno-dios"
+      ],
+      "updatedAt": "2026-12-01T15:00:00.000Z"
     }
   }
 }
