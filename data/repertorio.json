@@ -1,6 +1,6 @@
 {
   "app": "repertorio-alabanza",
-  "exportedAt": "2026-12-01T12:00:00.000Z",
+  "exportedAt": "2026-12-01T13:00:00.000Z",
   "songs": {
     "s_cristo-nuestra-gloria": {
       "artist": "Gracia Soberana Música feat. Jonathan & Sarah Jerez (David Zimmer, Nathan Stiff)",
@@ -517,6 +517,77 @@
       "createdAt": "2026-12-01T12:00:00.000Z",
       "cover": "data/covers/mirare-al-rey.jpg",
       "updatedAt": "2026-12-01T12:00:00.000Z"
+    },
+    "s_al-que-es-digno": {
+      "title": "Al que es digno",
+      "artist": "Marcos Witt",
+      "key": "D",
+      "bpm": 110,
+      "timeSig": "4/4",
+      "themes": [
+        "alabanza",
+        "dignidad de Cristo",
+        "el Cordero",
+        "celebración"
+      ],
+      "notes": "Álbum Venció (1996). Tono Re en todas las versiones. 110 bpm en la grabación original (unos 111 en el 25 Concierto Conmemorativo, 98 en la versión con LIVING del álbum Legado). Buena para abrir.",
+      "link": "https://songbpm.com/@marcos-witt/al-que-es-digno",
+      "lyrics": "",
+      "createdAt": "2026-12-01T13:00:00.000Z",
+      "updatedAt": "2026-12-01T13:00:00.000Z"
+    },
+    "s_te-alabare-mi-buen-jesus": {
+      "title": "Te alabaré mi buen Jesús",
+      "artist": "Danilo Montero",
+      "key": "B",
+      "bpm": 119,
+      "timeSig": "4/4",
+      "themes": [
+        "alabanza",
+        "gozo",
+        "celebración",
+        "amor a Jesús"
+      ],
+      "notes": "Álbum Admirable (1997), 4:17. Tono Si y unos 119 bpm en la versión de estudio. Hay versiones en vivo en otros tonos (por ejemplo Sol, en el medley con \"Bueno es alabar\").",
+      "link": "https://tunebat.com/Info/Te-Alabar-mi-Buen-Jes-s-Danilo-Montero/276bAkEjn6stlbAHQtynLz",
+      "lyrics": "",
+      "createdAt": "2026-12-01T13:00:00.000Z",
+      "updatedAt": "2026-12-01T13:00:00.000Z"
+    },
+    "s_gracias-marcos-witt": {
+      "title": "Gracias",
+      "artist": "Marcos Witt",
+      "key": "",
+      "bpm": null,
+      "timeSig": "4/4",
+      "themes": [
+        "gratitud",
+        "acción de gracias",
+        "amor de Dios"
+      ],
+      "notes": "Tonalidad y tempo SIN CONFIRMAR: las fuentes no coinciden (Sol menor / Si♭ / Si; entre 60 y 125 bpm según la versión). Hay grabaciones en Venció (1996), en el 25 Concierto Conmemorativo y un medley \"Gracias / Tu fidelidad\" con Un Corazón. Anota aquí el tono en que la canta el equipo. Temas deducidos del título.",
+      "link": "https://songbpm.com/@marcos-witt/gracias-NUz5tSp8qI",
+      "lyrics": "",
+      "createdAt": "2026-12-01T13:00:00.000Z",
+      "updatedAt": "2026-12-01T13:00:00.000Z"
+    },
+    "s_dulce-refugio": {
+      "title": "Dulce refugio",
+      "artist": "Danilo Montero",
+      "key": "C",
+      "bpm": 63,
+      "timeSig": "4/4",
+      "themes": [
+        "refugio",
+        "intimidad con Dios",
+        "descanso en Dios",
+        "adoración"
+      ],
+      "notes": "Tono Do. Los analizadores automáticos dan 125 bpm; como balada se siente a la mitad (unos 63, como marcan otras transcripciones). El álbum varía según la fuente (Admirable, 1997, o una colección de 2012). En Danilo En Vivo aparece en medley con \"Siempre contigo\", en Re. Temas deducidos del título.",
+      "link": "https://tunebat.com/Info/Dulce-Refugio-Danilo-Montero/4F8SqY5AxxIydkDBsCE6IT",
+      "lyrics": "",
+      "createdAt": "2026-12-01T13:00:00.000Z",
+      "updatedAt": "2026-12-01T13:00:00.000Z"
     }
   },
   "services": {
@@ -623,6 +694,19 @@
         "s_lavada-por-siempre"
       ],
       "updatedAt": "2026-12-01T12:00:00.000Z"
+    },
+    "v_2026-10-04-domingo": {
+      "date": "2026-10-04",
+      "type": "domingo",
+      "name": "",
+      "notes": "",
+      "songIds": [
+        "s_al-que-es-digno",
+        "s_te-alabare-mi-buen-jesus",
+        "s_gracias-marcos-witt",
+        "s_dulce-refugio"
+      ],
+      "updatedAt": "2026-12-01T13:00:00.000Z"
     }
   }
 }
