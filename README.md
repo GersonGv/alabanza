@@ -1,4 +1,8 @@
-# Repertorio de Alabanza
+<p align="center"><img src="data/logo/ibej-logo.png" alt="IBEJ" width="140"></p>
+
+# Repertorio de Alabanza · IBEJ
+
+Ministerio de alabanza de la **Iglesia Bíblica es Jesús (IBEJ)**.
 
 App para el ministerio de alabanza: busca canciones del repertorio y guarda su tonalidad, tempo, compás, temas, letra y notas. También registra qué se cantó en cada servicio (domingos, miércoles y eventos especiales) y muestra qué canciones no se han cantado últimamente.
 
@@ -15,6 +19,7 @@ App para el ministerio de alabanza: busca canciones del repertorio y guarda su t
 ## Archivos
 
 - `index.html`: la app completa en un solo archivo (HTML, CSS y JS, sin dependencias).
+- `data/logo/`: logo de IBEJ (marca para el encabezado, favicon y logo completo).
 - `data/repertorio.json`: canciones y servicios precargados. En modo independiente se combinan con lo que ya hay en el navegador: entra lo nuevo y se actualiza lo que haya cambiado, pero no se recupera lo que borraste en ese navegador.
 - `.nojekyll`: hace que GitHub Pages sirva los archivos tal cual.
 

@@ -4,7 +4,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <style>body{margin:0}[hidden]{display:none!important}img{max-width:100%}:root{padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}</style>
-<title>Repertorio de Alabanza</title>
+<title>Repertorio de Alabanza IBEJ</title>
+<link rel="icon" type="image/png" href="data/logo/favicon.png">
 <meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -64,7 +65,11 @@ a{color:var(--accent)}
 header.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--chrome);border-bottom:1px solid var(--chrome-line)}
 .top .wrap{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding-block:9px}
 .brand{display:flex;align-items:center;gap:8px;font-weight:700;font-size:16.5px;letter-spacing:-.01em;color:var(--chrome-ink)}
-.brand svg{flex:none}
+.brand .logo{width:34px;height:34px;flex:none;border-radius:50%;background:#fff;display:inline-flex;align-items:center;justify-content:center;box-shadow:0 1px 2px rgba(31,44,28,.18)}
+.brand .logo img{width:26px;height:26px;display:block}
+.brand .bt{display:flex;flex-direction:column;line-height:1.15;min-width:0}
+.brand .bt b{font-weight:700}
+.brand .bt small{font-size:11.5px;font-weight:600;opacity:.75;letter-spacing:0;white-space:nowrap}
 nav.tabs{display:flex;gap:2px;margin-left:8px;overflow-x:auto;max-width:100%;scrollbar-width:none}
 nav.tabs::-webkit-scrollbar{display:none}
 nav.tabs a{padding:5px 13px;border-radius:999px;text-decoration:none;color:rgba(31,44,28,.72);font-weight:600;font-size:13.5px;white-space:nowrap;border:1px solid transparent}
@@ -86,6 +91,8 @@ nav.tabs a[aria-current="page"]{background:#fff;color:#20242F;border-color:rgba(
 @media (max-width:640px){
   .top .wrap{gap:8px;padding-block:8px}
   .brand{font-size:15px}
+  .brand .bt small{font-size:10.5px}
+  .brand .abbr{display:none}
   .mode{order:2;margin-left:auto;font-size:11px;padding:2px 9px}
   nav.tabs{order:3;flex-basis:100%;margin-left:0;padding-bottom:1px}
 }
@@ -305,8 +312,8 @@ textarea.input{resize:vertical}
 <header class="top">
   <div class="wrap">
     <div class="brand">
-      <svg width="24" height="24" viewBox="0 0 24 24" aria-hidden="true"><rect x="0.5" y="0.5" width="23" height="23" rx="6" fill="#4F6D2B"/><g stroke="#fff" stroke-width="1" opacity=".5"><line x1="5" y1="8" x2="19" y2="8"/><line x1="5" y1="11" x2="19" y2="11"/><line x1="5" y1="14" x2="19" y2="14"/><line x1="5" y1="17" x2="19" y2="17"/></g><ellipse cx="10" cy="16" rx="2.7" ry="2" fill="#fff" transform="rotate(-20 10 16)"/><rect x="12" y="5.5" width="1.3" height="10.5" fill="#fff"/></svg>
-      <span>Repertorio</span>
+      <span class="logo"><img src="data/logo/ibej-mark.png" alt="Logo de IBEJ" width="26" height="26"></span>
+      <span class="bt"><b>Repertorio de Alabanza</b><small>Iglesia Bíblica es Jesús <span class="abbr">(IBEJ)</span></small></span>
     </div>
     <nav class="tabs" aria-label="Secciones">
       <a href="#repertorio" data-view="repertorio">Repertorio</a>
@@ -808,7 +815,7 @@ async function suggestThemes(p) {
   if (!title && !lyrics) { box.innerHTML = `<div class="note">Escribe al menos el título o la letra.</div>`; return; }
   box.innerHTML = `<div class="note" style="display:flex;gap:8px;align-items:center"><span class="spinner"></span> Leyendo la canción…</div>`;
   try {
-    const r = await sample.json(`Eres asistente de un líder de alabanza de una iglesia cristiana hispana. Sugiere entre 3 y 6 temas cortos (1-3 palabras, en español, minúsculas) que describan de qué trata esta canción, útiles para buscarla después (ej: "gracia", "la cruz", "fidelidad de Dios", "espíritu santo", "adoración", "gozo", "entrega", "santa cena"). Si conoces la canción y no hay letra, básate en lo que sepas. Responde solo JSON: {"themes": ["..."]}.\n\nTítulo: ${title}\nArtista: ${$("#sArtist", p).value}\nLetra:\n${lyrics.slice(0, 3000)}`);
+    const r = await sample.json(`Eres asistente de un líder de alabanza de la Iglesia Bíblica es Jesús (IBEJ), una iglesia cristiana hispana. Sugiere entre 3 y 6 temas cortos (1-3 palabras, en español, minúsculas) que describan de qué trata esta canción, útiles para buscarla después (ej: "gracia", "la cruz", "fidelidad de Dios", "espíritu santo", "adoración", "gozo", "entrega", "santa cena"). Si conoces la canción y no hay letra, básate en lo que sepas. Responde solo JSON: {"themes": ["..."]}.\n\nTítulo: ${title}\nArtista: ${$("#sArtist", p).value}\nLetra:\n${lyrics.slice(0, 3000)}`);
     const th = Array.isArray(r?.themes) ? r.themes.filter(x => typeof x === "string").slice(0, 6) : [];
     const cur = $("#sThemes", p).value.split(",").map(t => t.trim()).filter(Boolean);
     const merged = [...cur]; for (const t of th) if (!merged.some(c => norm(c) === norm(t))) merged.push(t);
@@ -1021,7 +1028,7 @@ $("#askForm").onsubmit = async e => {
       return { id: s.id, titulo: s.title, artista: s.artist || undefined, tono: s.key || undefined, bpm: s.bpm || undefined, temas: (s.themes || []).length ? s.themes : undefined,
         ultima_vez: l ? `${l} (${agoText(daysSince(l))})` : "nunca registrada", veces: timesSung(s.id), letra: s.lyrics ? s.lyrics.replace(/\s+/g, " ").slice(0, 220) : undefined };
     });
-    const prompt = `Eres un asistente para un líder de alabanza de una iglesia cristiana hispana. Hoy es ${TODAY}.
+    const prompt = `Eres un asistente para un líder de alabanza de la Iglesia Bíblica es Jesús (IBEJ), una iglesia cristiana hispana. Hoy es ${TODAY}.
 El líder quiere armar la lista de canciones para un servicio de tipo "${TYPES[type]}" con ${n} canciones.
 Tema o enfoque que pidió: """${topic}"""
 ${fresh ? "Da preferencia a canciones que no se han cantado en las últimas semanas, sin sacrificar que encajen con el tema." : "No importa si se cantaron recientemente."}
