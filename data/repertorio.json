@@ -1,6 +1,6 @@
 {
   "app": "repertorio-alabanza",
-  "exportedAt": "2026-12-01T15:00:00.000Z",
+  "exportedAt": "2026-12-01T16:00:00.000Z",
   "songs": {
     "s_cristo-nuestra-gloria": {
       "artist": "Gracia Soberana Música feat. Jonathan & Sarah Jerez (David Zimmer, Nathan Stiff)",
@@ -683,6 +683,81 @@
       "lyrics": "",
       "createdAt": "2026-12-01T15:00:00.000Z",
       "updatedAt": "2026-12-01T15:00:00.000Z"
+    },
+    "s_un-siervo-para-tu-gloria": {
+      "title": "Un siervo para tu gloria",
+      "artist": "Adoración La IBI & Gracia Soberana Música",
+      "key": "B",
+      "bpm": 130,
+      "timeSig": "4/4",
+      "themes": [
+        "servicio",
+        "vivir para la gloria de Dios",
+        "consagración",
+        "entrega"
+      ],
+      "notes": "Álbum El Dios que adoramos (en vivo), 5:32. Tono Si, 130 bpm; coinciden Multitracks, Tunebat y Musicstax. Pistas también en Si♭ y Do. Temas deducidos del título.",
+      "link": "https://www.multitracks.com/songs/Adoracion-La-IBI/El-Dios-Que-Adoramos/Un-Siervo-para-Tu-Gloria/",
+      "cover": "data/covers/el-dios-que-adoramos.jpg",
+      "lyrics": "",
+      "createdAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z"
+    },
+    "s_glorioso-eres-jesus": {
+      "title": "Glorioso eres, Jesús",
+      "artist": "Adoración La IBI & Gracia Soberana Música (Bob Kauflin)",
+      "key": "G",
+      "bpm": 102,
+      "timeSig": "4/4",
+      "themes": [
+        "gloria de Cristo",
+        "exaltación de Cristo",
+        "alabanza",
+        "celebración"
+      ],
+      "notes": "Álbum La Salvación es del Señor (2014), 4:37. Tono Sol, 102 bpm (Multitracks; Chordify da 103). Acordes base: C, G, Em, D, Am. Temas deducidos del título.",
+      "link": "https://www.multitracks.com/songs/Adoracion-La-IBI/La-Salvacion-es-del-Senor/Glorioso-eres,-Jesus/overview/",
+      "cover": "data/covers/la-salvacion-es-del-senor.jpg",
+      "lyrics": "",
+      "createdAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z"
+    },
+    "s_el-me-sostendra": {
+      "title": "Él me sostendrá",
+      "artist": "Conferencia Expositores (himno de Ada R. Habershon)",
+      "key": "A",
+      "bpm": null,
+      "timeSig": "4/4",
+      "themes": [
+        "perseverancia",
+        "seguridad de la salvación",
+        "fidelidad de Dios",
+        "Juan 6:39"
+      ],
+      "notes": "Himno \"He Will Hold Me Fast\" (Ada R. Habershon). Tono La según Musicstax y una versión de la Conferencia 2018; la de 2024 está en La♭. Tempo SIN CONFIRMAR: entre 103 y 120 bpm según la grabación. Anota el tono y tempo en que la canta el equipo.",
+      "link": "https://musicstax.com/track/el-me-sostendra/44DP2clgGUL4nb8u2b4qIf",
+      "lyrics": "",
+      "createdAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z"
+    },
+    "s_vivir-es-cristo": {
+      "title": "Vivir es Cristo",
+      "artist": "Jonathan & Sarah Jerez",
+      "key": "G",
+      "bpm": 90,
+      "timeSig": "4/4",
+      "themes": [
+        "vivir para Cristo",
+        "Filipenses 1:21",
+        "entrega",
+        "esperanza eterna"
+      ],
+      "notes": "Canción título del álbum Vivir es Cristo (2013), 5:58. Tono Sol, 90 bpm (Tunebat y Musicstax). La grabación es de Jonathan & Sarah Jerez. Temas deducidos del título (\"para mí el vivir es Cristo\").",
+      "link": "https://tunebat.com/Info/Vivir-Es-Cristo-Jonathan-Sarah-Jerez/0X2cr5ijct9wgL9349fzLZ",
+      "cover": "data/covers/vivir-es-cristo.jpg",
+      "lyrics": "",
+      "createdAt": "2026-12-01T16:00:00.000Z",
+      "updatedAt": "2026-12-01T16:00:00.000Z"
     }
   },
   "services": {
@@ -828,6 +903,19 @@
         "s_el-digno-dios"
       ],
       "updatedAt": "2026-12-01T15:00:00.000Z"
+    },
+    "v_2026-09-13-domingo": {
+      "date": "2026-09-13",
+      "type": "domingo",
+      "name": "",
+      "notes": "",
+      "songIds": [
+        "s_un-siervo-para-tu-gloria",
+        "s_glorioso-eres-jesus",
+        "s_el-me-sostendra",
+        "s_vivir-es-cristo"
+      ],
+      "updatedAt": "2026-12-01T16:00:00.000Z"
     }
   }
 }
