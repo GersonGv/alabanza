@@ -1,6 +1,6 @@
 {
   "app": "repertorio-alabanza",
-  "exportedAt": "2026-12-01T18:00:00.000Z",
+  "exportedAt": "2026-12-01T19:00:00.000Z",
   "songs": {
     "s_cristo-nuestra-gloria": {
       "artist": "Gracia Soberana Música feat. Jonathan & Sarah Jerez (David Zimmer, Nathan Stiff)",
@@ -851,6 +851,24 @@
       "lyrics": "",
       "createdAt": "2026-12-01T18:00:00.000Z",
       "updatedAt": "2026-12-01T18:00:00.000Z"
+    },
+    "s_al-mundo-paz-hay-libertad": {
+      "title": "Al mundo paz / Hay libertad (medley)",
+      "artist": "Adoración La IBI",
+      "key": "D",
+      "bpm": 108,
+      "timeSig": "4/4",
+      "themes": [
+        "Navidad",
+        "nacimiento de Cristo",
+        "gozo",
+        "libertad en Cristo"
+      ],
+      "lyrics": "",
+      "notes": "Medley del villancico \"Al mundo paz\" con \"Hay libertad\". EP Celebremos el Gran Regalo (2016), 4:06. Tono Re (confirmado por el equipo), 108 bpm (Multitracks, SongBPM y Tunebat; Chordify y Shazam dan 107). Acordes base: D, G, Bm, A.",
+      "link": "https://www.multitracks.com/songs/Adoracion-La-IBI/Celebremos-El-Gran-Regalo/Al-Mundo-Paz-Hay-Libertad/",
+      "createdAt": "2026-12-01T19:00:00.000Z",
+      "updatedAt": "2026-12-01T19:00:00.000Z"
     }
   },
   "services": {
@@ -1035,6 +1053,19 @@
         "s_la-bondad-de-dios"
       ],
       "updatedAt": "2026-12-01T18:00:00.000Z"
+    },
+    "v_2026-12-06-domingo": {
+      "date": "2026-12-06",
+      "type": "domingo",
+      "name": "",
+      "notes": "Tonos: Al mundo paz / Hay libertad en Re, Mi alma te canta en La, Ante el trono celestial en Re, Dulce refugio en Do.",
+      "songIds": [
+        "s_al-mundo-paz-hay-libertad",
+        "s_mi-alma-te-canta",
+        "s_ante-el-trono-celestial",
+        "s_dulce-refugio"
+      ],
+      "updatedAt": "2026-12-01T19:00:00.000Z"
     }
   }
 }
