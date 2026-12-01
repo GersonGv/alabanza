@@ -1,6 +1,6 @@
 {
   "app": "repertorio-alabanza",
-  "exportedAt": "2026-12-01T17:00:00.000Z",
+  "exportedAt": "2026-12-01T18:00:00.000Z",
   "songs": {
     "s_cristo-nuestra-gloria": {
       "artist": "Gracia Soberana Música feat. Jonathan & Sarah Jerez (David Zimmer, Nathan Stiff)",
@@ -795,6 +795,62 @@
       "lyrics": "",
       "createdAt": "2026-12-01T17:00:00.000Z",
       "updatedAt": "2026-12-01T17:00:00.000Z"
+    },
+    "s_ante-el-trono-celestial": {
+      "title": "Ante el trono celestial",
+      "artist": "Adoración La IBI & Gracia Soberana Música",
+      "key": "D",
+      "bpm": 68,
+      "timeSig": "3/4",
+      "themes": [
+        "Cristo nuestro intercesor",
+        "justificación",
+        "seguridad en Cristo",
+        "Hebreos 7:25"
+      ],
+      "notes": "Versión en español del himno \"Before the Throne of God Above\" (letra de Charitie Bancroft). Álbum El Dios que adoramos, 4:59. Tono Re, 68 bpm en 3/4 (Multitracks); la versión en vivo aparece como 136, el mismo tempo contado al doble. Pistas también en Re♭ y Mi♭. La grabación tiene cambios de tempo.",
+      "link": "https://www.multitracks.com/songs/Adoracion-La-IBI/El-Dios-Que-Adoramos/Ante-el-Trono-Celestial/",
+      "cover": "data/covers/el-dios-que-adoramos.jpg",
+      "lyrics": "",
+      "createdAt": "2026-12-01T18:00:00.000Z",
+      "updatedAt": "2026-12-01T18:00:00.000Z"
+    },
+    "s_contempla-a-dios": {
+      "title": "Contempla a Dios",
+      "artist": "Adoración La IBI & Gracia Soberana Música",
+      "key": "C",
+      "bpm": 70,
+      "timeSig": "4/4",
+      "themes": [
+        "majestad de Dios",
+        "grandeza de Dios",
+        "Cristo Rey",
+        "Isaías 40"
+      ],
+      "notes": "Versión en español de \"Behold Our God\" (Sovereign Grace). Álbum El Dios que adoramos (2013), 6:41. Tono Do, 70 bpm (Multitracks, Secuencias y Cifra Club coinciden en Do).",
+      "link": "https://www.multitracks.com/songs/La-IBI-And-Sovereign-Grace-Music/El-Dios-Que-Adoramos/Contempla-a-Dios/",
+      "cover": "data/covers/el-dios-que-adoramos.jpg",
+      "lyrics": "",
+      "createdAt": "2026-12-01T18:00:00.000Z",
+      "updatedAt": "2026-12-01T18:00:00.000Z"
+    },
+    "s_la-bondad-de-dios": {
+      "title": "La bondad de Dios",
+      "artist": "Versión en español de \"Goodness of God\" (Bethel Music) — intérprete por confirmar",
+      "key": "",
+      "bpm": 63,
+      "timeSig": "4/4",
+      "themes": [
+        "bondad de Dios",
+        "fidelidad de Dios",
+        "gratitud",
+        "testimonio"
+      ],
+      "notes": "Escrita por Ben Fielding, Ed Cash, Jenn Johnson, Brian Johnson y Jason Ingram. Hay muchas versiones en español: Church of the City (Sol, 68 bpm), Danilo Montero (Sol), Fellowship y Blanca (La♭). La original en inglés está en La♭ a 63 bpm. Tonalidad SIN CONFIRMAR: anota en qué tono la canta el equipo y qué versión siguen.",
+      "link": "https://www.secuencias.com/songs/Church-Of-The-City/La-Bondad-De-Dios/La-Bondad-De-Dios/overview/",
+      "lyrics": "",
+      "createdAt": "2026-12-01T18:00:00.000Z",
+      "updatedAt": "2026-12-01T18:00:00.000Z"
     }
   },
   "services": {
@@ -966,6 +1022,19 @@
         "s_dame-a-cristo"
       ],
       "updatedAt": "2026-12-01T17:00:00.000Z"
+    },
+    "v_2026-08-30-domingo": {
+      "date": "2026-08-30",
+      "type": "domingo",
+      "name": "",
+      "notes": "",
+      "songIds": [
+        "s_ante-el-trono-celestial",
+        "s_la-salvacion-es-del-senor",
+        "s_contempla-a-dios",
+        "s_la-bondad-de-dios"
+      ],
+      "updatedAt": "2026-12-01T18:00:00.000Z"
     }
   }
 }
