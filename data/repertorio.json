@@ -1,6 +1,6 @@
 {
   "app": "repertorio-alabanza",
-  "exportedAt": "2026-12-01T16:00:00.000Z",
+  "exportedAt": "2026-12-01T17:00:00.000Z",
   "songs": {
     "s_cristo-nuestra-gloria": {
       "artist": "Gracia Soberana Música feat. Jonathan & Sarah Jerez (David Zimmer, Nathan Stiff)",
@@ -758,6 +758,43 @@
       "lyrics": "",
       "createdAt": "2026-12-01T16:00:00.000Z",
       "updatedAt": "2026-12-01T16:00:00.000Z"
+    },
+    "s_gracias-dios": {
+      "title": "Gracias Dios",
+      "artist": "Para Su Gloria (PSG)",
+      "key": "G",
+      "bpm": 112,
+      "timeSig": "4/4",
+      "themes": [
+        "gratitud",
+        "acción de gracias",
+        "fidelidad de Dios",
+        "celebración"
+      ],
+      "notes": "Versión en vivo, 5:01. Tono Sol, 111–112 bpm (SongBPM, Songdata, Chordify y Cifra Club coinciden en Sol). Acordes base: C, D, G, Em. Temas deducidos del título.",
+      "link": "https://songbpm.com/@para-su-gloria/gracias-dios-en-vivo",
+      "lyrics": "",
+      "createdAt": "2026-12-01T17:00:00.000Z",
+      "updatedAt": "2026-12-01T17:00:00.000Z"
+    },
+    "s_nuestro-dios": {
+      "title": "Nuestro Dios",
+      "artist": "Gracia Soberana Música feat. Jonathan & Sarah Jerez (Bob Kauflin, Jon Althoff)",
+      "key": "Bb",
+      "bpm": 85,
+      "timeSig": "4/4",
+      "themes": [
+        "grandeza de Dios",
+        "soberanía de Dios",
+        "alabanza",
+        "adoración"
+      ],
+      "notes": "Álbum En Ti Esperamos (2022), 3:57. Tono Si♭ según el sitio oficial de Sovereign Grace. Tempo: Shazam da 84; Tunebat y Trackify dan unos 170, que es el mismo tempo contado al doble. Temas deducidos del título.",
+      "link": "https://sovereigngracemusic.com/music/songs/nuestro-dios/",
+      "cover": "data/covers/en-ti-esperamos.jpg",
+      "lyrics": "",
+      "createdAt": "2026-12-01T17:00:00.000Z",
+      "updatedAt": "2026-12-01T17:00:00.000Z"
     }
   },
   "services": {
@@ -916,6 +953,19 @@
         "s_vivir-es-cristo"
       ],
       "updatedAt": "2026-12-01T16:00:00.000Z"
+    },
+    "v_2026-09-06-domingo": {
+      "date": "2026-09-06",
+      "type": "domingo",
+      "name": "",
+      "notes": "",
+      "songIds": [
+        "s_gracias-dios",
+        "s_mirare-al-rey",
+        "s_nuestro-dios",
+        "s_dame-a-cristo"
+      ],
+      "updatedAt": "2026-12-01T17:00:00.000Z"
     }
   }
 }
