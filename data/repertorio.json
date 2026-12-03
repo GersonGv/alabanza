@@ -1,6 +1,6 @@
 {
   "app": "repertorio-alabanza",
-  "exportedAt": "2026-12-01T22:00:00.000Z",
+  "exportedAt": "2026-12-03T12:00:00.000Z",
   "songs": {
     "s_cristo-nuestra-gloria": {
       "artist": "Gracia Soberana Música feat. Jonathan & Sarah Jerez (David Zimmer, Nathan Stiff)",
@@ -1078,6 +1078,19 @@
         "s_dulce-refugio"
       ],
       "updatedAt": "2026-12-01T19:00:00.000Z"
+    },
+    "v_2026-12-05-especial": {
+      "date": "2026-12-05",
+      "type": "especial",
+      "name": "Aniversario",
+      "notes": "Acordes pendientes.",
+      "songIds": [
+        "s_el-dios-que-adoramos",
+        "s_gracias-dios",
+        "s_te-doy-gracias",
+        "s_la-bondad-de-dios"
+      ],
+      "updatedAt": "2026-12-03T12:00:00.000Z"
     }
   }
 }
