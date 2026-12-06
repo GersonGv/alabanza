@@ -1,6 +1,6 @@
 {
   "app": "repertorio-alabanza",
-  "exportedAt": "2026-12-03T12:00:00.000Z",
+  "exportedAt": "2026-12-06T12:00:00.000Z",
   "songs": {
     "s_cristo-nuestra-gloria": {
       "artist": "Gracia Soberana Música feat. Jonathan & Sarah Jerez (David Zimmer, Nathan Stiff)",
@@ -114,7 +114,8 @@
       ],
       "timeSig": "4/4",
       "title": "El Dios que adoramos",
-      "updatedAt": "2026-11-25T00:00:00.000Z"
+      "updatedAt": "2026-12-06T12:00:00.000Z",
+      "chords": "https://drive.google.com/file/d/10xsWeMbpOAkwe4TIkopa8QUV9OWh56Pq/view?usp=drivesdk"
     },
     "s_empieza-en-mi": {
       "artist": "Jonathan & Sarah Jerez",
@@ -481,7 +482,8 @@
       "link": "https://tunebat.com/Info/Te-Doy-Gracias-Jonathan-Sarah-Jerez/0hvmRrUysvv5KEQEoODsQA",
       "createdAt": "2026-12-01T12:00:00.000Z",
       "cover": "data/covers/periscopio.jpg",
-      "updatedAt": "2026-12-01T12:00:00.000Z"
+      "updatedAt": "2026-12-06T12:00:00.000Z",
+      "chords": "https://drive.google.com/file/d/1Uvq9F-bSaaUTvwsecaaW-sf_TDJscx-K/view?usp=drivesdk"
     },
     "s_senor-mi-redentor-y-roca": {
       "title": "Señor, mi Redentor y Roca",
@@ -781,7 +783,8 @@
       "link": "https://songbpm.com/@para-su-gloria/gracias-dios-en-vivo",
       "lyrics": "",
       "createdAt": "2026-12-01T17:00:00.000Z",
-      "updatedAt": "2026-12-01T17:00:00.000Z"
+      "updatedAt": "2026-12-06T12:00:00.000Z",
+      "chords": "https://drive.google.com/file/d/1SsMoEGUHG7N7ZXxlM1vS4_5fQDbxlwKB/view?usp=drivesdk"
     },
     "s_nuestro-dios": {
       "title": "Nuestro Dios",
@@ -845,8 +848,8 @@
     },
     "s_la-bondad-de-dios": {
       "title": "La bondad de Dios",
-      "artist": "Versión en español de \"Goodness of God\" (Bethel Music) — intérprete por confirmar",
-      "key": "",
+      "artist": "Versión en español de \"Goodness of God\" (Bethel Music)",
+      "key": "Ab",
       "bpm": 63,
       "timeSig": "4/4",
       "themes": [
@@ -855,11 +858,12 @@
         "gratitud",
         "testimonio"
       ],
-      "notes": "Escrita por Ben Fielding, Ed Cash, Jenn Johnson, Brian Johnson y Jason Ingram. Hay muchas versiones en español: Church of the City (Sol, 68 bpm), Danilo Montero (Sol), Fellowship y Blanca (La♭). La original en inglés está en La♭ a 63 bpm. Tonalidad SIN CONFIRMAR: anota en qué tono la canta el equipo y qué versión siguen.",
+      "notes": "El equipo la toca en La♭, 63 bpm, 4/4 (según su hoja de acordes), igual que la original en inglés. Versión en español de \"Goodness of God\" (Bethel Music), escrita por Ben Fielding, Ed Cash, Jenn Johnson, Brian Johnson y Jason Ingram. Otras versiones en español: Church of the City y Danilo Montero (Sol), Fellowship y Blanca (La♭).",
       "link": "https://www.secuencias.com/songs/Church-Of-The-City/La-Bondad-De-Dios/La-Bondad-De-Dios/overview/",
       "lyrics": "",
       "createdAt": "2026-12-01T18:00:00.000Z",
-      "updatedAt": "2026-12-01T18:00:00.000Z"
+      "updatedAt": "2026-12-06T12:00:00.000Z",
+      "chords": "https://drive.google.com/file/d/1mJ3XCAuAZdltVkvUCVMwOneo0KoiNWgN/view?usp=drivesdk"
     },
     "s_al-mundo-paz-hay-libertad": {
       "title": "Al mundo paz / Hay libertad (medley)",
@@ -1083,14 +1087,14 @@
       "date": "2026-12-05",
       "type": "especial",
       "name": "Aniversario",
-      "notes": "Acordes pendientes.",
+      "notes": "",
       "songIds": [
         "s_el-dios-que-adoramos",
         "s_gracias-dios",
         "s_te-doy-gracias",
         "s_la-bondad-de-dios"
       ],
-      "updatedAt": "2026-12-03T12:00:00.000Z"
+      "updatedAt": "2026-12-06T12:00:00.000Z"
     }
   }
 }
