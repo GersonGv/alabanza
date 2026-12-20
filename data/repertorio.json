@@ -1,6 +1,6 @@
 {
   "app": "repertorio-alabanza",
-  "exportedAt": "2026-12-20T19:00:00.000Z",
+  "exportedAt": "2026-12-20T20:00:00.000Z",
   "songs": {
     "s_cristo-nuestra-gloria": {
       "artist": "Gracia Soberana Música feat. Jonathan & Sarah Jerez (David Zimmer, Nathan Stiff)",
@@ -976,6 +976,787 @@
       "link": "https://songbpm.com/@jonathan-sarah-jerez/gloria-en-las-alturas",
       "createdAt": "2026-12-20T18:00:00.000Z",
       "updatedAt": "2026-12-20T18:00:00.000Z"
+    },
+    "s_gracias-senor-me-has-tomado": {
+      "title": "Gracias Señor (Me has tomado en tus brazos)",
+      "artist": "Coro de adoración",
+      "key": "Em",
+      "bpm": null,
+      "timeSig": "",
+      "themes": [
+        "gratitud",
+        "salvación",
+        "la cruz"
+      ],
+      "lyrics": "",
+      "notes": "Hoja en Mi menor (coro en Sol).",
+      "link": "",
+      "chords": "https://drive.google.com/file/d/13g2rUqHxPM1Qz9hVnrNyjlZxs8p6ZQ1d/view?usp=drivesdk",
+      "createdAt": "2026-12-20T20:00:00.000Z",
+      "updatedAt": "2026-12-20T20:00:00.000Z"
+    },
+    "s_nada-es-imposible": {
+      "title": "Nada es imposible",
+      "artist": "Jonathan & Sarah Jerez",
+      "key": "E",
+      "bpm": 94,
+      "timeSig": "4/4",
+      "themes": [
+        "poder de Dios",
+        "soberanía de Dios",
+        "esperanza"
+      ],
+      "lyrics": "",
+      "notes": "Letra y música de Jonathan & Sarah Jerez, © 2017 Jerez Music. Tono Mi, 94 bpm según la hoja.",
+      "link": "",
+      "chords": "https://drive.google.com/file/d/1xsnddb95JZGkozfuv86Ctzr7fOEKWhZp/view?usp=drivesdk",
+      "createdAt": "2026-12-20T20:00:00.000Z",
+      "updatedAt": "2026-12-20T20:00:00.000Z"
+    },
+    "s_no-hay-otro-nombre": {
+      "title": "No hay otro nombre",
+      "artist": "Hillsong Worship (\"No Other Name\")",
+      "key": "G",
+      "bpm": null,
+      "timeSig": "4/4",
+      "themes": [
+        "nombre de Jesús",
+        "exaltación de Cristo",
+        "resurrección"
+      ],
+      "lyrics": "",
+      "notes": "Tono Sol según la hoja. En la carpeta también está la versión en inglés: https://drive.google.com/file/d/1YQfZnA0pNqwROqZvqaTlCCloWvVap_NF/view?usp=drivesdk",
+      "link": "",
+      "chords": "https://drive.google.com/file/d/1f2rZBUIa7XVEouNN0Lpao2fjnICgq5Gp/view?usp=drivesdk",
+      "createdAt": "2026-12-20T20:00:00.000Z",
+      "updatedAt": "2026-12-20T20:00:00.000Z"
+    },
+    "s_en-esto-creo": {
+      "title": "En esto creo (El Credo)",
+      "artist": "Hillsong Worship (\"This I Believe\")",
+      "key": "C",
+      "bpm": 71,
+      "timeSig": "4/4",
+      "themes": [
+        "el Credo",
+        "Trinidad",
+        "fe",
+        "resurrección"
+      ],
+      "lyrics": "",
+      "notes": "La hoja está en inglés, en Do, 71 bpm. También hay un PDF de \"This I Believe\": https://drive.google.com/file/d/1OfY8KfV5uHmZgSB3mcZUdx2IfEFwgymo/view?usp=drivesdk",
+      "link": "",
+      "chords": "https://drive.google.com/file/d/1kMoyL5IIHEbASsXoKtAQUQ_uxfVX5ejn/view?usp=drivesdk",
+      "createdAt": "2026-12-20T20:00:00.000Z",
+      "updatedAt": "2026-12-20T20:00:00.000Z"
+    },
+    "s_dios-imparable": {
+      "title": "Dios imparable",
+      "artist": "Marcos Witt",
+      "key": "A",
+      "bpm": 82,
+      "timeSig": "4/4",
+      "themes": [
+        "poder de Dios",
+        "confianza",
+        "alabanza"
+      ],
+      "lyrics": "",
+      "notes": "Tono La, 82 bpm, 4/4 según la hoja (Director Creativo).",
+      "link": "",
+      "chords": "https://drive.google.com/file/d/1PixTslmH9nUF7Vc2AJp67ANZbYDXLDm8/view?usp=drivesdk",
+      "createdAt": "2026-12-20T20:00:00.000Z",
+      "updatedAt": "2026-12-20T20:00:00.000Z"
+    },
+    "s_te-amo-senor": {
+      "title": "Te amo Señor",
+      "artist": "Majo y Dan",
+      "key": "Gb",
+      "bpm": null,
+      "timeSig": "",
+      "themes": [
+        "amor a Dios",
+        "adopción",
+        "salvación"
+      ],
+      "lyrics": "",
+      "notes": "Hoja en Sol♭.",
+      "link": "",
+      "chords": "https://drive.google.com/file/d/1hDWVb6R3S1azy8927crGLIabYMS_Aag1/view?usp=drivesdk",
+      "createdAt": "2026-12-20T20:00:00.000Z",
+      "updatedAt": "2026-12-20T20:00:00.000Z"
+    },
+    "s_tu-fidelidad": {
+      "title": "Tu fidelidad",
+      "artist": "Marcos Witt",
+      "key": "E",
+      "bpm": null,
+      "timeSig": "",
+      "themes": [
+        "fidelidad de Dios",
+        "adoración"
+      ],
+      "lyrics": "",
+      "notes": "La hoja trae la canción en Mi y en Fa.",
+      "link": "",
+      "chords": "https://drive.google.com/file/d/1-pMpnpn2ZIMZx2Xeh67o_9nG_Ap33Q8n/view?usp=drivesdk",
+      "createdAt": "2026-12-20T20:00:00.000Z",
+      "updatedAt": "2026-12-20T20:00:00.000Z"
+    },
+    "s_quiero-levantar-mis-manos": {
+      "title": "Quiero levantar mis manos",
+      "artist": "Majo y Dan (original de Marcos Witt)",
+      "key": "A",
+      "bpm": 62,
+      "timeSig": "",
+      "themes": [
+        "adoración",
+        "entrega",
+        "gratitud"
+      ],
+      "lyrics": "",
+      "notes": "Álbum Adoración de Majo y Dan. Tono La, 62 bpm. También hay partitura en la carpeta.",
+      "link": "",
+      "chords": "https://drive.google.com/file/d/1KKyy-Pt6SBEeRiNu214I7lDDPaXDMJh4/view?usp=drivesdk",
+      "createdAt": "2026-12-20T20:00:00.000Z",
+      "updatedAt": "2026-12-20T20:00:00.000Z"
+    },
+    "s_hay-poder": {
+      "title": "Hay poder",
+      "artist": "Coalo Zamorano",
+      "key": "A",
+      "bpm": null,
+      "timeSig": "",
+      "themes": [
+        "la sangre de Cristo",
+        "victoria",
+        "libertad"
+      ],
+      "lyrics": "",
+      "notes": "Nueva versión. Letra y música de Coalo Zamorano, © 2011. Hoja en La.",
+      "link": "",
+      "chords": "https://drive.google.com/file/d/1TRO7qeYfxwR0Ncpqloq61Aop571z1TYx/view?usp=drivesdk",
+      "createdAt": "2026-12-20T20:00:00.000Z",
+      "updatedAt": "2026-12-20T20:00:00.000Z"
+    },
+    "s_el-amor-de-cristo": {
+      "title": "El amor de Cristo",
+      "artist": "Adoración La IBI & Gracia Soberana Música",
+      "key": "B",
+      "bpm": 82,
+      "timeSig": "4/4",
+      "themes": [
+        "amor de Cristo",
+        "salvación",
+        "seguridad en Cristo"
+      ],
+      "lyrics": "",
+      "notes": "Álbum La Salvación es del Señor. Música y letra original de Mark Altrogge, Jordan Kauflin y Joel Sczebel (© 2012). Tono Si, 82 bpm.",
+      "link": "",
+      "chords": "https://drive.google.com/file/d/1HI3LzW4aP2hQuOvi9PRFS3zNTMvxW-PU/view?usp=drivesdk",
+      "createdAt": "2026-12-20T20:00:00.000Z",
+      "updatedAt": "2026-12-20T20:00:00.000Z",
+      "cover": "data/covers/la-salvacion-es-del-senor.jpg"
+    },
+    "s_en-ti-confia-mi-corazon": {
+      "title": "En ti confía mi corazón",
+      "artist": "Coro tradicional",
+      "key": "E",
+      "bpm": null,
+      "timeSig": "",
+      "themes": [
+        "confianza",
+        "descanso en Dios",
+        "voluntad de Dios"
+      ],
+      "lyrics": "",
+      "notes": "Hoja en Mi.",
+      "link": "",
+      "chords": "https://drive.google.com/file/d/19d5U2KOKi5jDWo98Oj3nx5lvos7l5KUS/view?usp=drivesdk",
+      "createdAt": "2026-12-20T20:00:00.000Z",
+      "updatedAt": "2026-12-20T20:00:00.000Z"
+    },
+    "s_ven-es-hora-de-adorarle": {
+      "title": "Ven, es hora de adorarle",
+      "artist": "Marco Barrientos",
+      "key": "E",
+      "bpm": null,
+      "timeSig": "",
+      "themes": [
+        "llamado a adorar",
+        "majestad de Dios",
+        "alabanza"
+      ],
+      "lyrics": "",
+      "notes": "Hoja en Mi. Buena para abrir.",
+      "link": "",
+      "chords": "https://drive.google.com/file/d/1wAbc8AFXDJoBjFNEf6RZJw2XmepJOwjo/view?usp=drivesdk",
+      "createdAt": "2026-12-20T20:00:00.000Z",
+      "updatedAt": "2026-12-20T20:00:00.000Z"
+    },
+    "s_la-gloria-de-la-cruz": {
+      "title": "La gloria de la cruz",
+      "artist": "Gracia Soberana Música (Bob Kauflin)",
+      "key": "E",
+      "bpm": 64,
+      "timeSig": "",
+      "themes": [
+        "la cruz",
+        "expiación",
+        "redención"
+      ],
+      "lyrics": "",
+      "notes": "Álbum El Dios que adoramos. Música y letra original de Bob Kauflin (© 2000). Tono Mi, 64 bpm.",
+      "link": "",
+      "chords": "https://drive.google.com/file/d/1HTvwPtXbDoxiFOwIWMzE7DpgOzYTk1Fg/view?usp=drivesdk",
+      "createdAt": "2026-12-20T20:00:00.000Z",
+      "updatedAt": "2026-12-20T20:00:00.000Z",
+      "cover": "data/covers/el-dios-que-adoramos.jpg"
+    },
+    "s_recordamos-hoy": {
+      "title": "Recordamos hoy (Canción de comunión)",
+      "artist": "Jonathan & Sarah Jerez",
+      "key": "F",
+      "bpm": null,
+      "timeSig": "",
+      "themes": [
+        "Santa Cena",
+        "la cruz",
+        "segunda venida"
+      ],
+      "lyrics": "",
+      "notes": "Canción para la Santa Cena. Hoja en Fa.",
+      "link": "",
+      "chords": "https://drive.google.com/file/d/1lzsw_9rq12eifY15ZMTTSTx-6eKhSoMg/view?usp=drivesdk",
+      "createdAt": "2026-12-20T20:00:00.000Z",
+      "updatedAt": "2026-12-20T20:00:00.000Z"
+    },
+    "s_que-seria-de-mi": {
+      "title": "Qué sería de mí",
+      "artist": "Jesús Adrián Romero",
+      "key": "G",
+      "bpm": null,
+      "timeSig": "",
+      "themes": [
+        "gracia",
+        "amor de Dios",
+        "testimonio"
+      ],
+      "lyrics": "",
+      "notes": "Hoja en Sol.",
+      "link": "",
+      "chords": "https://drive.google.com/file/d/1zg3lOqbDfJ2KKW2i3Lso8561aEDGRuq5/view?usp=drivesdk",
+      "createdAt": "2026-12-20T20:00:00.000Z",
+      "updatedAt": "2026-12-20T20:00:00.000Z"
+    },
+    "s_hermoso-nombre": {
+      "title": "Hermoso Nombre",
+      "artist": "Hillsong Worship (\"What a Beautiful Name\")",
+      "key": "D",
+      "bpm": null,
+      "timeSig": "4/4",
+      "themes": [
+        "nombre de Jesús",
+        "resurrección",
+        "encarnación"
+      ],
+      "lyrics": "",
+      "notes": "Hoja del equipo (IBEJ) en Re.",
+      "link": "",
+      "chords": "https://drive.google.com/file/d/1UyXBOwaC68bl8emSdpo-3lYzf8pn5dRr/view?usp=drivesdk",
+      "createdAt": "2026-12-20T20:00:00.000Z",
+      "updatedAt": "2026-12-20T20:00:00.000Z"
+    },
+    "s_rey-de-gloria": {
+      "title": "Rey de gloria (¿Quién rompe el poder del pecado?)",
+      "artist": "Versión en español de \"This Is Amazing Grace\" (Phil Wickham)",
+      "key": "B",
+      "bpm": null,
+      "timeSig": "",
+      "themes": [
+        "gracia",
+        "Rey de gloria",
+        "dignidad del Cordero"
+      ],
+      "lyrics": "",
+      "notes": "Hoja en Si. Coro: \"Gracia sublime es\".",
+      "link": "",
+      "chords": "https://drive.google.com/file/d/1LYH83XTk0J01gVT-kqXW-mPcZy_S4GxK/view?usp=drivesdk",
+      "createdAt": "2026-12-20T20:00:00.000Z",
+      "updatedAt": "2026-12-20T20:00:00.000Z"
+    },
+    "s_eres-todopoderoso": {
+      "title": "Eres todopoderoso",
+      "artist": "Danilo Montero",
+      "key": "D",
+      "bpm": null,
+      "timeSig": "",
+      "themes": [
+        "poder de Dios",
+        "majestad",
+        "adoración"
+      ],
+      "lyrics": "",
+      "notes": "Hoja del equipo (IBEJ) en Re, con el coro también en Mi.",
+      "link": "",
+      "chords": "https://drive.google.com/file/d/1nPKW5rubItkk8HyezhMCwPnESzJyvG3W/view?usp=drivesdk",
+      "createdAt": "2026-12-20T20:00:00.000Z",
+      "updatedAt": "2026-12-20T20:00:00.000Z"
+    },
+    "s_por-siempre-vino-nuevo": {
+      "title": "Por siempre (Dios es fuerte)",
+      "artist": "Vino Nuevo (versión de \"Forever\", Chris Tomlin)",
+      "key": "G",
+      "bpm": null,
+      "timeSig": "",
+      "themes": [
+        "fidelidad de Dios",
+        "amor eterno",
+        "gratitud"
+      ],
+      "lyrics": "",
+      "notes": "Hoja en Sol; el último coro sube a La.",
+      "link": "",
+      "chords": "https://drive.google.com/file/d/1isnP8jnADFoRyQwH1RPgmVkfOFnPqUTy/view?usp=drivesdk",
+      "createdAt": "2026-12-20T20:00:00.000Z",
+      "updatedAt": "2026-12-20T20:00:00.000Z"
+    },
+    "s_santo-por-siempre": {
+      "title": "Santo por siempre",
+      "artist": "Versión en español de \"Holy Forever\" (Chris Tomlin)",
+      "key": "G",
+      "bpm": null,
+      "timeSig": "",
+      "themes": [
+        "santidad de Dios",
+        "nombre de Jesús",
+        "adoración"
+      ],
+      "lyrics": "",
+      "notes": "Hoja en Sol (Mi menor). También hay partitura: https://drive.google.com/file/d/1rIEq7CEDfbi6i9jeML8YAWSQrmfLBlgJ/view?usp=drivesdk",
+      "link": "",
+      "chords": "https://drive.google.com/file/d/1xV4hR9S6TGGNufJ0BqZfId3Ec0ipGLCA/view?usp=drivesdk",
+      "createdAt": "2026-12-20T20:00:00.000Z",
+      "updatedAt": "2026-12-20T20:00:00.000Z"
+    },
+    "s_ten-piedad-de-mi": {
+      "title": "Ten piedad de mí",
+      "artist": "Adoración La IBI & Gracia Soberana Música (Jonathan Jerez)",
+      "key": "Eb",
+      "bpm": 85,
+      "timeSig": "",
+      "themes": [
+        "arrepentimiento",
+        "perdón",
+        "misericordia",
+        "Salmo 51"
+      ],
+      "lyrics": "",
+      "notes": "Álbum La Salvación es del Señor. Música y letra de Jonathan Jerez (© 2014). Tono Mi♭ (Do menor), 85 bpm.",
+      "link": "",
+      "chords": "https://drive.google.com/file/d/1iuK_GNpkZ2Kl3dQMe5jaHY5x7CQu0T3V/view?usp=drivesdk",
+      "createdAt": "2026-12-20T20:00:00.000Z",
+      "updatedAt": "2026-12-20T20:00:00.000Z",
+      "cover": "data/covers/la-salvacion-es-del-senor.jpg"
+    },
+    "s_a-el-el-alto-y-sublime": {
+      "title": "A Él, el alto y sublime",
+      "artist": "Gadiel Espinoza",
+      "key": "Bb",
+      "bpm": 60,
+      "timeSig": "",
+      "themes": [
+        "majestad de Dios",
+        "santidad",
+        "adoración"
+      ],
+      "lyrics": "",
+      "notes": "Partitura en Si♭ que modula a Si, 60 bpm.",
+      "link": "",
+      "chords": "https://drive.google.com/file/d/1d1oSRWiON86cN2PbWxM6zG5Mopa5uu7P/view?usp=drivesdk",
+      "createdAt": "2026-12-20T20:00:00.000Z",
+      "updatedAt": "2026-12-20T20:00:00.000Z"
+    },
+    "s_hay-libertad": {
+      "title": "Hay libertad",
+      "artist": "Adoración La IBI & Gracia Soberana Música",
+      "key": "D",
+      "bpm": 108,
+      "timeSig": "",
+      "themes": [
+        "libertad en Cristo",
+        "redención",
+        "evangelio"
+      ],
+      "lyrics": "",
+      "notes": "Álbum La Salvación es del Señor. Letra de Jonathan Jerez y Luis Núñez, música de Jonathan Jerez (© 2014). Tono Re, 108 bpm. También se canta en el medley con \"Al mundo paz\".",
+      "link": "",
+      "chords": "https://drive.google.com/file/d/17nyFGI5_o_z5mnh-gJUrHWf2zJtuyew5/view?usp=drivesdk",
+      "createdAt": "2026-12-20T20:00:00.000Z",
+      "updatedAt": "2026-12-20T20:00:00.000Z",
+      "cover": "data/covers/la-salvacion-es-del-senor.jpg"
+    },
+    "s_venga-a-mi-el-pecador": {
+      "title": "Venga a mí el pecador",
+      "artist": "",
+      "key": "B",
+      "bpm": null,
+      "timeSig": "",
+      "themes": [
+        "invitación",
+        "la sangre de Cristo",
+        "salvación"
+      ],
+      "lyrics": "",
+      "notes": "Hoja en Si. Autor sin identificar.",
+      "link": "",
+      "chords": "https://drive.google.com/file/d/1fKqdq8R7CfaBXC11Mpw6pymVqS2el-gh/view?usp=drivesdk",
+      "createdAt": "2026-12-20T20:00:00.000Z",
+      "updatedAt": "2026-12-20T20:00:00.000Z"
+    },
+    "s_hosanna": {
+      "title": "Hosanna",
+      "artist": "Hillsong (\"Hosanna\")",
+      "key": "E",
+      "bpm": null,
+      "timeSig": "",
+      "themes": [
+        "Rey de gloria",
+        "avivamiento",
+        "entrega"
+      ],
+      "lyrics": "",
+      "notes": "La hoja está en inglés, en Mi.",
+      "link": "",
+      "chords": "https://drive.google.com/file/d/1cWaUaWdTTtmF1m_oCqff6W_N3m8shGrO/view?usp=drivesdk",
+      "createdAt": "2026-12-20T20:00:00.000Z",
+      "updatedAt": "2026-12-20T20:00:00.000Z"
+    },
+    "s_por-siempre-forever": {
+      "title": "Por siempre (Forever)",
+      "artist": "Kari Jobe (versión de En Espíritu y en Verdad)",
+      "key": "Ab",
+      "bpm": 72,
+      "timeSig": "4/4",
+      "themes": [
+        "resurrección",
+        "victoria de Cristo",
+        "la cruz"
+      ],
+      "lyrics": "",
+      "notes": "Tono La♭, 72 bpm según la hoja. Hay otra hoja en Mi: https://drive.google.com/file/d/1SoQCiZXnnHHX1SsqmuR5Jh9EFx1DxXxz/view?usp=drivesdk",
+      "link": "",
+      "chords": "https://drive.google.com/file/d/1bYo4A66UvuyjeHzX_brH2MCUAsGVq8mn/view?usp=drivesdk",
+      "createdAt": "2026-12-20T20:00:00.000Z",
+      "updatedAt": "2026-12-20T20:00:00.000Z"
+    },
+    "s_jesus-el-mesias": {
+      "title": "Jesús el Mesías",
+      "artist": "Versión en español de \"Jesus Messiah\" (Chris Tomlin)",
+      "key": "A",
+      "bpm": null,
+      "timeSig": "",
+      "themes": [
+        "Emanuel",
+        "la cruz",
+        "esperanza"
+      ],
+      "lyrics": "",
+      "notes": "Hoja en La. Habla de Emanuel y de la cruz: funciona en Navidad y en Santa Cena.",
+      "link": "",
+      "chords": "https://drive.google.com/file/d/11p026LYym1EYSmsAM9GzCxiSN_boOYer/view?usp=drivesdk",
+      "createdAt": "2026-12-20T20:00:00.000Z",
+      "updatedAt": "2026-12-20T20:00:00.000Z"
+    },
+    "s_nadie-es-como-tu": {
+      "title": "Nadie es como tú",
+      "artist": "Para Su Gloria",
+      "key": "F",
+      "bpm": 76,
+      "timeSig": "4/4",
+      "themes": [
+        "santidad de Dios",
+        "Dios creador",
+        "resurrección"
+      ],
+      "lyrics": "",
+      "notes": "Tono Fa, 76 bpm según la hoja.",
+      "link": "",
+      "chords": "https://drive.google.com/file/d/1JBCZyMKsJrC7OnV1BD9Xbd1iS2ITAHvI/view?usp=drivesdk",
+      "createdAt": "2026-12-20T20:00:00.000Z",
+      "updatedAt": "2026-12-20T20:00:00.000Z"
+    },
+    "s_a-ti-la-gloria": {
+      "title": "A ti la gloria",
+      "artist": "Adoración La IBI & Gracia Soberana Música (Mark Altrogge)",
+      "key": "A",
+      "bpm": 131,
+      "timeSig": "",
+      "themes": [
+        "gloria de Dios",
+        "soberanía de Dios",
+        "providencia"
+      ],
+      "lyrics": "",
+      "notes": "Álbum La Salvación es del Señor. Tono La, 131 bpm.",
+      "link": "",
+      "chords": "https://drive.google.com/file/d/1fwXGrjdX51SWmhj_HktUh90hp1oTmJ9d/view?usp=drivesdk",
+      "createdAt": "2026-12-20T20:00:00.000Z",
+      "updatedAt": "2026-12-20T20:00:00.000Z",
+      "cover": "data/covers/la-salvacion-es-del-senor.jpg"
+    },
+    "s_mi-roca": {
+      "title": "Mi roca",
+      "artist": "Hillsong Worship (\"Cornerstone\")",
+      "key": "C",
+      "bpm": null,
+      "timeSig": "",
+      "themes": [
+        "Cristo nuestra roca",
+        "esperanza",
+        "segunda venida"
+      ],
+      "lyrics": "",
+      "notes": "Basada en el himno \"Mi esperanza firme está\". Hoja en Do.",
+      "link": "",
+      "chords": "https://drive.google.com/file/d/1VkCwd4QHWzct2_tSktsPYrzHyFlDx_2s/view?usp=drivesdk",
+      "createdAt": "2026-12-20T20:00:00.000Z",
+      "updatedAt": "2026-12-20T20:00:00.000Z"
+    },
+    "s_quien-como-el-senor": {
+      "title": "Quién como el Señor",
+      "artist": "",
+      "key": "",
+      "bpm": 102,
+      "timeSig": "",
+      "themes": [
+        "grandeza de Dios",
+        "alabanza",
+        "celebración"
+      ],
+      "lyrics": "",
+      "notes": "Partitura en 3 páginas, arreglo soul-salsa a 102 bpm. Página 2: https://drive.google.com/file/d/1kEbiGB2DjPdAP2Y2wXNLtK5yqoYMXWKw/view?usp=drivesdk · página 3: https://drive.google.com/file/d/1qggWkxoiwk7nnjyD5rUF6U40GDl4ozvN/view?usp=drivesdk. Tono y autor por confirmar.",
+      "link": "",
+      "chords": "https://drive.google.com/file/d/1WjoZtyUwSETTfLzPlWC0rN61K0nUisIT/view?usp=drivesdk",
+      "createdAt": "2026-12-20T20:00:00.000Z",
+      "updatedAt": "2026-12-20T20:00:00.000Z"
+    },
+    "s_espera-en-dios": {
+      "title": "Espera en Dios",
+      "artist": "Jonathan & Sarah Jerez (Sarah Jerez)",
+      "key": "Bb",
+      "bpm": 75,
+      "timeSig": "4/4",
+      "themes": [
+        "esperar en Dios",
+        "esperanza",
+        "Lamentaciones 3",
+        "consuelo en la prueba"
+      ],
+      "lyrics": "",
+      "notes": "Letra y música de Sarah Jerez, © 2017 Jerez Music. Tono Si♭, 75 bpm.",
+      "link": "",
+      "chords": "https://drive.google.com/file/d/1WnPU9-W3vV68AQUwNygqrlyvgLXsKzfF/view?usp=drivesdk",
+      "createdAt": "2026-12-20T20:00:00.000Z",
+      "updatedAt": "2026-12-20T20:00:00.000Z"
+    },
+    "s_glorioso-intercambio": {
+      "title": "Glorioso intercambio",
+      "artist": "Adoración La IBI",
+      "key": "A",
+      "bpm": 66,
+      "timeSig": "4/4",
+      "themes": [
+        "justificación",
+        "la cruz",
+        "gracia"
+      ],
+      "lyrics": "",
+      "notes": "Tono La, 66 bpm según la hoja. Hay más hojas en la carpeta (JPG y PDF).",
+      "link": "",
+      "chords": "https://drive.google.com/file/d/1CP1gfzVjo-5EMKS_lXhYReB_59Rkg2t-/view?usp=drivesdk",
+      "createdAt": "2026-12-20T20:00:00.000Z",
+      "updatedAt": "2026-12-20T20:00:00.000Z"
+    },
+    "s_digno-es-el-senor": {
+      "title": "Digno es el Señor",
+      "artist": "Marcela Gándara",
+      "key": "G",
+      "bpm": null,
+      "timeSig": "",
+      "themes": [
+        "dignidad de Cristo",
+        "la cruz",
+        "gratitud"
+      ],
+      "lyrics": "",
+      "notes": "Hoja en Sol.",
+      "link": "",
+      "chords": "https://drive.google.com/file/d/1tCAtpZEaykWKSzg6QLl47ucOBh7_xww8/view?usp=drivesdk",
+      "createdAt": "2026-12-20T20:00:00.000Z",
+      "updatedAt": "2026-12-20T20:00:00.000Z"
+    },
+    "s_rey-de-reyes-te-adoramos": {
+      "title": "Rey de reyes, te adoramos",
+      "artist": "",
+      "key": "D",
+      "bpm": null,
+      "timeSig": "",
+      "themes": [
+        "Rey de reyes",
+        "majestad",
+        "celebración"
+      ],
+      "lyrics": "",
+      "notes": "Hoja en Re. Autor sin identificar.",
+      "link": "",
+      "chords": "https://drive.google.com/file/d/1dbu-VDszYJM6fbXNzQ13J5Ux5zvmqtA6/view?usp=drivesdk",
+      "createdAt": "2026-12-20T20:00:00.000Z",
+      "updatedAt": "2026-12-20T20:00:00.000Z"
+    },
+    "s_tu-gracia-me-alcanzo": {
+      "title": "Tu gracia me alcanzó",
+      "artist": "Hillsong (versión en español)",
+      "key": "E",
+      "bpm": null,
+      "timeSig": "",
+      "themes": [
+        "gracia",
+        "perdón",
+        "entrega"
+      ],
+      "lyrics": "",
+      "notes": "Hoja en Mi.",
+      "link": "",
+      "chords": "https://drive.google.com/file/d/1g50v-40pZVY-0uXmYyzZn90V-vLZtINQ/view?usp=drivesdk",
+      "createdAt": "2026-12-20T20:00:00.000Z",
+      "updatedAt": "2026-12-20T20:00:00.000Z"
+    },
+    "s_the-anthem": {
+      "title": "The Anthem",
+      "artist": "Planetshakers",
+      "key": "Db",
+      "bpm": 76,
+      "timeSig": "4/4",
+      "themes": [
+        "victoria de Cristo",
+        "resurrección",
+        "celebración"
+      ],
+      "lyrics": "",
+      "notes": "En inglés. Tono Re♭, 76 bpm según la hoja.",
+      "link": "",
+      "chords": "https://drive.google.com/file/d/1jTJ7um067bZgps-_TQHEXprTqN5QOeCL/view?usp=drivesdk",
+      "createdAt": "2026-12-20T20:00:00.000Z",
+      "updatedAt": "2026-12-20T20:00:00.000Z"
+    },
+    "s_te-exaltamos": {
+      "title": "Te exaltamos",
+      "artist": "Semilla de Mostaza",
+      "key": "A",
+      "bpm": 70,
+      "timeSig": "",
+      "themes": [
+        "exaltación",
+        "adoración"
+      ],
+      "lyrics": "",
+      "notes": "Partitura en La, 70 bpm.",
+      "link": "",
+      "chords": "https://drive.google.com/file/d/154oZxUAPLtrFfbeq92g7o_4uOd8q8Pii/view?usp=drivesdk",
+      "createdAt": "2026-12-20T20:00:00.000Z",
+      "updatedAt": "2026-12-20T20:00:00.000Z"
+    },
+    "s_senor-eres-fiel": {
+      "title": "Señor, eres fiel",
+      "artist": "Israel Houghton (\"You Are Good\")",
+      "key": "E",
+      "bpm": null,
+      "timeSig": "",
+      "themes": [
+        "bondad de Dios",
+        "fidelidad de Dios",
+        "las naciones"
+      ],
+      "lyrics": "",
+      "notes": "La hoja está en inglés (\"Lord You Are Good\"), en Mi.",
+      "link": "",
+      "chords": "https://drive.google.com/file/d/1bklE0DSSsorSnlEEYBS9qaUHAaYSJURJ/view?usp=drivesdk",
+      "createdAt": "2026-12-20T20:00:00.000Z",
+      "updatedAt": "2026-12-20T20:00:00.000Z"
+    },
+    "s_enviame": {
+      "title": "Envíame",
+      "artist": "Adoración La IBI & Gracia Soberana Música",
+      "key": "E",
+      "bpm": 150,
+      "timeSig": "",
+      "themes": [
+        "misiones",
+        "evangelio",
+        "Isaías 6:8"
+      ],
+      "lyrics": "",
+      "notes": "Álbum La Salvación es del Señor. Música y letra de Federico Álvarez, Jonathan Jerez y José R. Peña (© 2014). Tono Mi, 150 bpm.",
+      "link": "",
+      "chords": "https://drive.google.com/file/d/1CwIp2AObXh_9am4zooXbAwSqM6H6Xevz/view?usp=drivesdk",
+      "createdAt": "2026-12-20T20:00:00.000Z",
+      "updatedAt": "2026-12-20T20:00:00.000Z",
+      "cover": "data/covers/la-salvacion-es-del-senor.jpg"
+    },
+    "s_de-tal-manera": {
+      "title": "De tal manera",
+      "artist": "Abel Zabala",
+      "key": "C",
+      "bpm": null,
+      "timeSig": "",
+      "themes": [
+        "amor de Dios",
+        "la cruz",
+        "entrega"
+      ],
+      "lyrics": "",
+      "notes": "Hoja en Do (piano).",
+      "link": "",
+      "chords": "https://drive.google.com/file/d/1dtaBxDazozQSDmGXsqMmSNpSBeaecm1B/view?usp=drivesdk",
+      "createdAt": "2026-12-20T20:00:00.000Z",
+      "updatedAt": "2026-12-20T20:00:00.000Z"
+    },
+    "s_santa-la-noche": {
+      "title": "Santa la noche",
+      "artist": "Villancico (\"O Holy Night\", Adolphe Adam)",
+      "key": "G",
+      "bpm": null,
+      "timeSig": "",
+      "themes": [
+        "Navidad",
+        "nacimiento de Cristo",
+        "adoración"
+      ],
+      "lyrics": "",
+      "notes": "Hoja en Sol.",
+      "link": "",
+      "chords": "https://drive.google.com/file/d/1ac1ArgzujjXcrgMMayrlYnR7awSRMMDR/view?usp=drivesdk",
+      "createdAt": "2026-12-20T20:00:00.000Z",
+      "updatedAt": "2026-12-20T20:00:00.000Z"
+    },
+    "s_as-the-deer": {
+      "title": "As the Deer (Como el ciervo)",
+      "artist": "Martin Nystrom",
+      "key": "D",
+      "bpm": null,
+      "timeSig": "4/4",
+      "themes": [
+        "anhelo de Dios",
+        "Salmo 42",
+        "adoración"
+      ],
+      "lyrics": "",
+      "notes": "Partitura en inglés, en Re. Basada en el Salmo 42:1.",
+      "link": "",
+      "chords": "https://drive.google.com/file/d/1RIS350Jo9dq0JLnVvpBOXAaEqrwpa93w/view?usp=drivesdk",
+      "createdAt": "2026-12-20T20:00:00.000Z",
+      "updatedAt": "2026-12-20T20:00:00.000Z"
     }
   },
   "services": {
