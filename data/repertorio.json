@@ -1,6 +1,6 @@
 {
   "app": "repertorio-alabanza",
-  "exportedAt": "2026-12-20T22:00:00.000Z",
+  "exportedAt": "2026-12-20T23:00:00.000Z",
   "songs": {
     "s_cristo-nuestra-gloria": {
       "artist": "Gracia Soberana Música feat. Jonathan & Sarah Jerez (David Zimmer, Nathan Stiff)",
@@ -19,9 +19,10 @@
       ],
       "timeSig": "4/4",
       "title": "Cristo nuestra gloria",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
+      "updatedAt": "2026-12-20T23:00:00.000Z",
       "chords": "https://drive.google.com/file/d/19Taz5LDTOb5rN9k38IyFe5oBccOyUDip/view?usp=drivesdk",
-      "spotify": "https://open.spotify.com/track/5CjdvcRullMQylEoVydQ3z"
+      "spotify": "https://open.spotify.com/track/5CjdvcRullMQylEoVydQ3z",
+      "youtube": "https://www.youtube.com/watch?v=-Gx8fPPcfuY"
     },
     "s_cuan-firme-cimiento": {
       "artist": "Gracia Soberana Música (himno tradicional)",
@@ -40,9 +41,10 @@
       ],
       "timeSig": "4/4",
       "title": "Cuán firme cimiento",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
+      "updatedAt": "2026-12-20T23:00:00.000Z",
       "chords": "https://drive.google.com/file/d/1SuRmWQ86SScCvysgmenQYpmiL2i5A7lK/view?usp=drivesdk",
-      "spotify": "https://open.spotify.com/track/5SRBCnYCk12MznPAeYylxf"
+      "spotify": "https://open.spotify.com/track/5SRBCnYCk12MznPAeYylxf",
+      "youtube": "https://www.youtube.com/watch?v=GZGTYaPDaX0"
     },
     "s_dame-a-cristo": {
       "artist": "Jonathan & Sarah Jerez",
@@ -61,9 +63,10 @@
       ],
       "timeSig": "",
       "title": "Dame a Cristo",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
+      "updatedAt": "2026-12-20T23:00:00.000Z",
       "chords": "https://drive.google.com/file/d/1B05nZAkHms8CEB9gDots20VzrI4rZAaN/view?usp=drivesdk",
-      "spotify": "https://open.spotify.com/track/5s372ZpItyc6NO8jKpEqc1"
+      "spotify": "https://open.spotify.com/track/5s372ZpItyc6NO8jKpEqc1",
+      "youtube": "https://www.youtube.com/watch?v=CQyfhpQlInA"
     },
     "s_digno-para-siempre": {
       "artist": "Para Su Gloria",
@@ -82,9 +85,10 @@
       ],
       "timeSig": "",
       "title": "Digno para siempre",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
+      "updatedAt": "2026-12-20T23:00:00.000Z",
       "chords": "https://drive.google.com/file/d/14kuCeDr7WHwytNy4vmLs_lb9D6zqHEQ0/view?usp=drivesdk",
-      "spotify": "https://open.spotify.com/track/7FbmIUj1NSKKP0FSqoWhVt"
+      "spotify": "https://open.spotify.com/track/7FbmIUj1NSKKP0FSqoWhVt",
+      "youtube": "https://www.youtube.com/watch?v=-gqX4G3jLvo"
     },
     "s_el-digno-dios": {
       "artist": "Alfarero",
@@ -103,9 +107,10 @@
       ],
       "timeSig": "4/4",
       "title": "El digno Dios",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
+      "updatedAt": "2026-12-20T23:00:00.000Z",
       "chords": "https://drive.google.com/file/d/1t1OCMJ-fg6YXrLvqx_5bwLkfr5y1ga1b/view?usp=drivesdk",
-      "spotify": "https://open.spotify.com/track/2q8x8LD3JUTDGhrtJHmYY6"
+      "spotify": "https://open.spotify.com/track/2q8x8LD3JUTDGhrtJHmYY6",
+      "youtube": "https://www.youtube.com/watch?v=1ydzXLOuiMM"
     },
     "s_el-dios-que-adoramos": {
       "artist": "Adoración La IBI & Sovereign Grace Music (Jonathan Jerez)",
@@ -124,9 +129,10 @@
       ],
       "timeSig": "4/4",
       "title": "El Dios que adoramos",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
+      "updatedAt": "2026-12-20T23:00:00.000Z",
       "chords": "https://drive.google.com/file/d/10xsWeMbpOAkwe4TIkopa8QUV9OWh56Pq/view?usp=drivesdk",
-      "spotify": "https://open.spotify.com/track/5hD2l9T4gX5N1c7G0ABZV8"
+      "spotify": "https://open.spotify.com/track/5hD2l9T4gX5N1c7G0ABZV8",
+      "youtube": "https://www.youtube.com/watch?v=RSAsPD3DN2A"
     },
     "s_empieza-en-mi": {
       "artist": "Jonathan & Sarah Jerez",
@@ -146,8 +152,9 @@
       ],
       "timeSig": "4/4",
       "title": "Empieza en mí",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
-      "spotify": "https://open.spotify.com/track/3BgajkzHd6JzFFBkK42aNz"
+      "updatedAt": "2026-12-20T23:00:00.000Z",
+      "spotify": "https://open.spotify.com/track/3BgajkzHd6JzFFBkK42aNz",
+      "youtube": "https://www.youtube.com/watch?v=z8yJpej5t0Q"
     },
     "s_gloria-al-senor-poderoso": {
       "artist": "Gracia Soberana Música (himno de Joachim Neander)",
@@ -187,9 +194,10 @@
       ],
       "timeSig": "4/4",
       "title": "Gracia más grande",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
+      "updatedAt": "2026-12-20T23:00:00.000Z",
       "chords": "https://drive.google.com/file/d/1NuBpzowJ1K0Av4O610bb1MYnU_L9M6Je/view?usp=drivesdk",
-      "spotify": "https://open.spotify.com/track/1XvJQz8LZShVlr8Sg0S7G0"
+      "spotify": "https://open.spotify.com/track/1XvJQz8LZShVlr8Sg0S7G0",
+      "youtube": "https://www.youtube.com/watch?v=CUH2CV0rldk"
     },
     "s_jesucristo-basta": {
       "artist": "Un Corazón",
@@ -208,9 +216,10 @@
       ],
       "timeSig": "4/4",
       "title": "Jesucristo basta",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
+      "updatedAt": "2026-12-20T23:00:00.000Z",
       "chords": "https://drive.google.com/file/d/1F0HDChV8RWV1u4rGJ3SCTmYTj5XF3AKf/view?usp=drivesdk",
-      "spotify": "https://open.spotify.com/track/6XgnLNskskRPjdfa3CyKGA"
+      "spotify": "https://open.spotify.com/track/6XgnLNskskRPjdfa3CyKGA",
+      "youtube": "https://www.youtube.com/watch?v=Xbqa9ai0lkE"
     },
     "s_la-salvacion-es-del-senor": {
       "artist": "Adoración La IBI",
@@ -229,9 +238,10 @@
       ],
       "timeSig": "4/4",
       "title": "La salvación es del Señor",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
+      "updatedAt": "2026-12-20T23:00:00.000Z",
       "chords": "https://drive.google.com/file/d/1VGc0vBtqQx9gb8cTX_JOMJBkTWIu4BfA/view?usp=drivesdk",
-      "spotify": "https://open.spotify.com/track/6XWEgirUI1s6YNpO7oVclI"
+      "spotify": "https://open.spotify.com/track/6XWEgirUI1s6YNpO7oVclI",
+      "youtube": "https://www.youtube.com/watch?v=kjbt9VY18Zg"
     },
     "s_mi-alma-esperara": {
       "artist": "Gracia Soberana Música feat. Jonathan & Sarah Jerez (Keaton Bunting, Bob Kauflin)",
@@ -250,9 +260,10 @@
       ],
       "timeSig": "6/8",
       "title": "Mi alma esperará",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
+      "updatedAt": "2026-12-20T23:00:00.000Z",
       "chords": "https://drive.google.com/file/d/1jquEyQeGfndDKMo_M1p4uAPQiN80PdiX/view?usp=drivesdk",
-      "spotify": "https://open.spotify.com/track/5omFjeEW0p51aEvLcUrztc"
+      "spotify": "https://open.spotify.com/track/5omFjeEW0p51aEvLcUrztc",
+      "youtube": "https://www.youtube.com/watch?v=vb9kikuQgxU"
     },
     "s_mi-alma-te-canta": {
       "artist": "Adoración La IBI",
@@ -293,9 +304,10 @@
       ],
       "timeSig": "4/4",
       "title": "Mi esperanza está en Jesús",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
+      "updatedAt": "2026-12-20T23:00:00.000Z",
       "chords": "https://drive.google.com/file/d/1fVXd9PFS0VA82U4_q1Guf9qgQhkluFDO/view?usp=drivesdk",
-      "spotify": "https://open.spotify.com/track/10mxd1Fub4oF75q5RANeW0"
+      "spotify": "https://open.spotify.com/track/10mxd1Fub4oF75q5RANeW0",
+      "youtube": "https://www.youtube.com/watch?v=oTu1mAMBgq4"
     },
     "s_nada-en-la-tierra": {
       "artist": "Adoración La IBI",
@@ -314,9 +326,10 @@
       ],
       "timeSig": "4/4",
       "title": "Nada en la tierra",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
+      "updatedAt": "2026-12-20T23:00:00.000Z",
       "chords": "https://drive.google.com/file/d/15wVRBHJ05gSSfYZvLJsoj8RVOBTXmb_6/view?usp=drivesdk",
-      "spotify": "https://open.spotify.com/track/4RcI0cZrtcw85ac45ikaAT"
+      "spotify": "https://open.spotify.com/track/4RcI0cZrtcw85ac45ikaAT",
+      "youtube": "https://www.youtube.com/watch?v=9oFqfoLOIE4"
     },
     "s_no-soy-yo-sino-cristo-en-mi": {
       "artist": "Doulos (Jonny Robinson, Rich Thompson, Michael Farren)",
@@ -336,9 +349,10 @@
       ],
       "timeSig": "",
       "title": "No soy yo, sino Cristo en mí",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
+      "updatedAt": "2026-12-20T23:00:00.000Z",
       "chords": "https://drive.google.com/file/d/1Ga1jCBmsAETDADOvRVbiKIjkst8N28mx/view?usp=drivesdk",
-      "spotify": "https://open.spotify.com/track/7nLlF9IGYUohJgwBV7RhNP"
+      "spotify": "https://open.spotify.com/track/7nLlF9IGYUohJgwBV7RhNP",
+      "youtube": "https://www.youtube.com/watch?v=UCfKeqOZiVw"
     },
     "s_nombre-sobre-todo": {
       "artist": "Adoración La IBI & Sovereign Grace Music",
@@ -357,9 +371,10 @@
       ],
       "timeSig": "4/4",
       "title": "Nombre sobre todo",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
+      "updatedAt": "2026-12-20T23:00:00.000Z",
       "chords": "https://drive.google.com/file/d/1019iQktySQIND_FqQCPC6CJuZdf2ovfw/view?usp=drivesdk",
-      "spotify": "https://open.spotify.com/track/2KxegHol3LWolTgDnC0v7R"
+      "spotify": "https://open.spotify.com/track/2KxegHol3LWolTgDnC0v7R",
+      "youtube": "https://www.youtube.com/watch?v=UzZbp82_MVw"
     },
     "s_pon-tu-mirada": {
       "artist": "Gracia Soberana Música feat. Jonathan & Sarah Jerez (George Romanacce, Nathan Stiff, Nic Trout, Kevin Winebarger)",
@@ -379,9 +394,10 @@
       ],
       "timeSig": "6/8",
       "title": "Pon tu mirada",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
+      "updatedAt": "2026-12-20T23:00:00.000Z",
       "chords": "https://drive.google.com/file/d/1uFWj2K2twEIHfyo28jzEomNuBYvkLfJu/view?usp=drivesdk",
-      "spotify": "https://open.spotify.com/track/1ka2t9aoLn7EY01aZGTy1L"
+      "spotify": "https://open.spotify.com/track/1ka2t9aoLn7EY01aZGTy1L",
+      "youtube": "https://www.youtube.com/watch?v=L8QBQ2R_IfY"
     },
     "s_por-todo-el-mundo": {
       "artist": "Conferencia Expositores (Keith Getty, Stuart Townend)",
@@ -401,8 +417,9 @@
       ],
       "timeSig": "",
       "title": "Por todo el mundo",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
-      "spotify": "https://open.spotify.com/track/3Qe4rkrlvAPbZTU6b8mVBo"
+      "updatedAt": "2026-12-20T23:00:00.000Z",
+      "spotify": "https://open.spotify.com/track/3Qe4rkrlvAPbZTU6b8mVBo",
+      "youtube": "https://www.youtube.com/watch?v=fQdelonLLz4"
     },
     "s_su-gracia-es-mayor": {
       "artist": "Conferencia Expositores (Matt Boswell, Matt Papa)",
@@ -421,9 +438,10 @@
       ],
       "timeSig": "",
       "title": "Su gracia es mayor",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
+      "updatedAt": "2026-12-20T23:00:00.000Z",
       "chords": "https://drive.google.com/file/d/1cls5aSy5CGmBvhx60wxAy_y5IGU4aoGW/view?usp=drivesdk",
-      "spotify": "https://open.spotify.com/track/4EsYN97fmW2QEe7NGk5tDR"
+      "spotify": "https://open.spotify.com/track/4EsYN97fmW2QEe7NGk5tDR",
+      "youtube": "https://www.youtube.com/watch?v=PfCHASwlz4s"
     },
     "s_todo-lo-que-creo-el-rey": {
       "artist": "Gracia Soberana Música (arreglo de Jonathan y Ryan Baird)",
@@ -442,9 +460,10 @@
       ],
       "timeSig": "4/4",
       "title": "Todo lo que creó el Rey",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
+      "updatedAt": "2026-12-20T23:00:00.000Z",
       "chords": "https://drive.google.com/file/d/1rG8-gzmwMkg9RDY1QcI-PtfYq6N1B3eM/view?usp=drivesdk",
-      "spotify": "https://open.spotify.com/track/5H06Ws1vlEqRM8mqeFucLw"
+      "spotify": "https://open.spotify.com/track/5H06Ws1vlEqRM8mqeFucLw",
+      "youtube": "https://www.youtube.com/watch?v=_hdojeu1qKM"
     },
     "s_tu-eres-santo": {
       "artist": "Adoración La IBI",
@@ -463,9 +482,10 @@
       ],
       "timeSig": "",
       "title": "Tú eres santo",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
+      "updatedAt": "2026-12-20T23:00:00.000Z",
       "chords": "https://drive.google.com/file/d/11stShlAlhELqjlnN1qMyUFyeVnIhFjJR/view?usp=drivesdk",
-      "spotify": "https://open.spotify.com/track/3iAjHfvLhwWds1Z8vFYfJG"
+      "spotify": "https://open.spotify.com/track/3iAjHfvLhwWds1Z8vFYfJG",
+      "youtube": "https://www.youtube.com/watch?v=S-XwYLjh828"
     },
     "s_vasijas-rotas": {
       "artist": "Hillsong en Español (Joel Houston, Jonas Myrin)",
@@ -485,9 +505,10 @@
       ],
       "timeSig": "4/4",
       "title": "Vasijas rotas (Sublime Gracia)",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
+      "updatedAt": "2026-12-20T23:00:00.000Z",
       "chords": "https://drive.google.com/file/d/1DC_oXQKhuAorfBiVXeBr-KL3aE7lpvI1/view?usp=drivesdk",
-      "spotify": "https://open.spotify.com/track/3cT6RUGFG9KZYrnuF0WMbK"
+      "spotify": "https://open.spotify.com/track/3cT6RUGFG9KZYrnuF0WMbK",
+      "youtube": "https://www.youtube.com/watch?v=6GDgPh_ilEM"
     },
     "s_venid-glorificad-a-dios": {
       "artist": "Gracia Soberana Música (Bob Kauflin, Tim Chester)",
@@ -506,9 +527,10 @@
       ],
       "timeSig": "6/8",
       "title": "Venid, glorificad a Dios",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
+      "updatedAt": "2026-12-20T23:00:00.000Z",
       "chords": "https://drive.google.com/file/d/1kxRFmYELtxKblkPbhP9Dlzy_X-zSEvyW/view?usp=drivesdk",
-      "spotify": "https://open.spotify.com/track/2kfYvNr7vnPfptWg80IYp7"
+      "spotify": "https://open.spotify.com/track/2kfYvNr7vnPfptWg80IYp7",
+      "youtube": "https://www.youtube.com/watch?v=eLLeqblJ8XY"
     },
     "s_te-doy-gracias": {
       "title": "Te doy gracias",
@@ -526,9 +548,10 @@
       "link": "https://tunebat.com/Info/Te-Doy-Gracias-Jonathan-Sarah-Jerez/0hvmRrUysvv5KEQEoODsQA",
       "createdAt": "2026-12-01T12:00:00.000Z",
       "cover": "data/covers/periscopio.jpg",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
+      "updatedAt": "2026-12-20T23:00:00.000Z",
       "chords": "https://drive.google.com/file/d/1Uvq9F-bSaaUTvwsecaaW-sf_TDJscx-K/view?usp=drivesdk",
-      "spotify": "https://open.spotify.com/track/0hvmRrUysvv5KEQEoODsQA"
+      "spotify": "https://open.spotify.com/track/0hvmRrUysvv5KEQEoODsQA",
+      "youtube": "https://www.youtube.com/watch?v=fuzmCA67pNw"
     },
     "s_senor-mi-redentor-y-roca": {
       "title": "Señor, mi Redentor y Roca",
@@ -569,9 +592,10 @@
       "link": "https://www.multitracks.com/songs/Adoracion-La-IBI/Mirare-Al-Rey/Lavada-Por-Siempre/",
       "createdAt": "2026-12-01T12:00:00.000Z",
       "cover": "data/covers/mirare-al-rey.jpg",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
+      "updatedAt": "2026-12-20T23:00:00.000Z",
       "chords": "https://drive.google.com/file/d/1AJvVf7oJVdka7Y8S4u-f-g9lCpBtpkEu/view?usp=drivesdk",
-      "spotify": "https://open.spotify.com/track/7jVYKZIGywRieVi3CpZwj9"
+      "spotify": "https://open.spotify.com/track/7jVYKZIGywRieVi3CpZwj9",
+      "youtube": "https://www.youtube.com/watch?v=sC6xR89B1_w"
     },
     "s_al-que-es-digno": {
       "title": "Al que es digno",
@@ -589,9 +613,10 @@
       "link": "https://songbpm.com/@marcos-witt/al-que-es-digno",
       "lyrics": "",
       "createdAt": "2026-12-01T13:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
+      "updatedAt": "2026-12-20T23:00:00.000Z",
       "chords": "https://drive.google.com/file/d/15a40mNB5rcBRxrguS_kPLfqTgMH1BXEQ/view?usp=drivesdk",
-      "spotify": "https://open.spotify.com/track/0w3BmJ7JCp65KWW4jc8ZoJ"
+      "spotify": "https://open.spotify.com/track/0w3BmJ7JCp65KWW4jc8ZoJ",
+      "youtube": "https://www.youtube.com/watch?v=pb-8DTuLwKY"
     },
     "s_te-alabare-mi-buen-jesus": {
       "title": "Te alabaré mi buen Jesús",
@@ -609,9 +634,10 @@
       "link": "https://tunebat.com/Info/Te-Alabar-mi-Buen-Jes-s-Danilo-Montero/276bAkEjn6stlbAHQtynLz",
       "lyrics": "",
       "createdAt": "2026-12-01T13:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
+      "updatedAt": "2026-12-20T23:00:00.000Z",
       "chords": "https://drive.google.com/file/d/1ZPCDVbKy92OTaMEEK87RI4esKsQqFlyv/view?usp=drivesdk",
-      "spotify": "https://open.spotify.com/track/7AyQEi7vGPBHyLwcLdtXxG"
+      "spotify": "https://open.spotify.com/track/7AyQEi7vGPBHyLwcLdtXxG",
+      "youtube": "https://www.youtube.com/watch?v=EbARGsagTYA"
     },
     "s_gracias-marcos-witt": {
       "title": "Gracias",
@@ -628,8 +654,9 @@
       "link": "https://songbpm.com/@marcos-witt/gracias-NUz5tSp8qI",
       "lyrics": "",
       "createdAt": "2026-12-01T13:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
-      "spotify": "https://open.spotify.com/track/6UdpT2mTtU24VKgTPQATRM"
+      "updatedAt": "2026-12-20T23:00:00.000Z",
+      "spotify": "https://open.spotify.com/track/6UdpT2mTtU24VKgTPQATRM",
+      "youtube": "https://www.youtube.com/watch?v=eZvp9aW70r8"
     },
     "s_dulce-refugio": {
       "title": "Dulce refugio",
@@ -669,9 +696,10 @@
       "cover": "data/covers/el-dios-que-adoramos.jpg",
       "lyrics": "",
       "createdAt": "2026-12-01T14:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
+      "updatedAt": "2026-12-20T23:00:00.000Z",
       "chords": "https://drive.google.com/file/d/1rQLzuRv6MlVDyALQ0181nS6cMRY5WrMe/view?usp=drivesdk",
-      "spotify": "https://open.spotify.com/track/0rAiSJ28FOyiL70vTqVCRq"
+      "spotify": "https://open.spotify.com/track/0rAiSJ28FOyiL70vTqVCRq",
+      "youtube": "https://www.youtube.com/watch?v=ObMlpYUExKg"
     },
     "s_mirare-al-rey": {
       "title": "Miraré al Rey",
@@ -690,9 +718,10 @@
       "cover": "data/covers/mirare-al-rey.jpg",
       "lyrics": "",
       "createdAt": "2026-12-01T14:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
+      "updatedAt": "2026-12-20T23:00:00.000Z",
       "chords": "https://drive.google.com/file/d/1y7ya2M4Gkrxu5z0uDEygp6OiiQ_VHLmc/view?usp=drivesdk",
-      "spotify": "https://open.spotify.com/track/773K2AA1LHJVFuCDhCSl2u"
+      "spotify": "https://open.spotify.com/track/773K2AA1LHJVFuCDhCSl2u",
+      "youtube": "https://www.youtube.com/watch?v=pIrLu6ELGj4"
     },
     "s_gracia-y-paz": {
       "title": "Gracia y paz",
@@ -733,9 +762,10 @@
       "cover": "data/covers/el-dios-que-adoramos.jpg",
       "lyrics": "",
       "createdAt": "2026-12-01T15:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
+      "updatedAt": "2026-12-20T23:00:00.000Z",
       "chords": "https://drive.google.com/file/d/1Ow5h4aNDFMELCHnBc3-YdY-moVfnSQHw/view?usp=drivesdk",
-      "spotify": "https://open.spotify.com/track/29UM6vX3WzUL700bGeDwFz"
+      "spotify": "https://open.spotify.com/track/29UM6vX3WzUL700bGeDwFz",
+      "youtube": "https://www.youtube.com/watch?v=8Lyr_LiZsKA"
     },
     "s_dios-poderoso": {
       "title": "Dios poderoso",
@@ -754,9 +784,10 @@
       "cover": "data/covers/la-salvacion-es-del-senor.jpg",
       "lyrics": "",
       "createdAt": "2026-12-01T15:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
+      "updatedAt": "2026-12-20T23:00:00.000Z",
       "chords": "https://drive.google.com/file/d/1DESgqHOUSd8uCE82oPiHXkAT6bcI5Mi_/view?usp=drivesdk",
-      "spotify": "https://open.spotify.com/track/46yyc0SDK2SN2V64Vj1ItY"
+      "spotify": "https://open.spotify.com/track/46yyc0SDK2SN2V64Vj1ItY",
+      "youtube": "https://www.youtube.com/watch?v=3sgajODJ__4"
     },
     "s_un-siervo-para-tu-gloria": {
       "title": "Un siervo para tu gloria",
@@ -775,9 +806,10 @@
       "cover": "data/covers/el-dios-que-adoramos.jpg",
       "lyrics": "",
       "createdAt": "2026-12-01T16:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
+      "updatedAt": "2026-12-20T23:00:00.000Z",
       "chords": "https://drive.google.com/file/d/14d1HGj8Lv5quITBGuNJnbAQlwyadz3qk/view?usp=drivesdk",
-      "spotify": "https://open.spotify.com/track/0DkH6VpYzmjxivyLBLL7Jf"
+      "spotify": "https://open.spotify.com/track/0DkH6VpYzmjxivyLBLL7Jf",
+      "youtube": "https://www.youtube.com/watch?v=_MsvCwPC2TE"
     },
     "s_glorioso-eres-jesus": {
       "title": "Glorioso eres, Jesús",
@@ -796,9 +828,10 @@
       "cover": "data/covers/la-salvacion-es-del-senor.jpg",
       "lyrics": "",
       "createdAt": "2026-12-01T16:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
+      "updatedAt": "2026-12-20T23:00:00.000Z",
       "chords": "https://drive.google.com/file/d/1SCPKq2octGBBTv2T5cwryxfMVtrlNys6/view?usp=drivesdk",
-      "spotify": "https://open.spotify.com/track/2XzZzRFdsVCmYgNWlNOL31"
+      "spotify": "https://open.spotify.com/track/2XzZzRFdsVCmYgNWlNOL31",
+      "youtube": "https://www.youtube.com/watch?v=EijyUdNxqo4"
     },
     "s_el-me-sostendra": {
       "title": "Él me sostendrá",
@@ -816,9 +849,10 @@
       "link": "https://musicstax.com/track/el-me-sostendra/44DP2clgGUL4nb8u2b4qIf",
       "lyrics": "",
       "createdAt": "2026-12-01T16:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
+      "updatedAt": "2026-12-20T23:00:00.000Z",
       "chords": "https://drive.google.com/file/d/1L150qd2k12eW2QTkOlcPpf2pa472ddwy/view?usp=drivesdk",
-      "spotify": "https://open.spotify.com/track/40p1yUbWO4sFDtdGnqxouW"
+      "spotify": "https://open.spotify.com/track/40p1yUbWO4sFDtdGnqxouW",
+      "youtube": "https://www.youtube.com/watch?v=moyiJtnLfLU"
     },
     "s_vivir-es-cristo": {
       "title": "Vivir es Cristo",
@@ -837,9 +871,10 @@
       "cover": "data/covers/vivir-es-cristo.jpg",
       "lyrics": "",
       "createdAt": "2026-12-01T16:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
+      "updatedAt": "2026-12-20T23:00:00.000Z",
       "chords": "https://drive.google.com/file/d/15r47Z18c3ZanRR8ctdiHpEeK7kT1YmdX/view?usp=drivesdk",
-      "spotify": "https://open.spotify.com/track/0X2cr5ijct9wgL9349fzLZ"
+      "spotify": "https://open.spotify.com/track/0X2cr5ijct9wgL9349fzLZ",
+      "youtube": "https://www.youtube.com/watch?v=ykXTiQrdCwE"
     },
     "s_gracias-dios": {
       "title": "Gracias Dios",
@@ -857,9 +892,10 @@
       "link": "https://songbpm.com/@para-su-gloria/gracias-dios-en-vivo",
       "lyrics": "",
       "createdAt": "2026-12-01T17:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
+      "updatedAt": "2026-12-20T23:00:00.000Z",
       "chords": "https://drive.google.com/file/d/1SsMoEGUHG7N7ZXxlM1vS4_5fQDbxlwKB/view?usp=drivesdk",
-      "spotify": "https://open.spotify.com/track/4rTuWxrQOGVyk1TWl3qsbO"
+      "spotify": "https://open.spotify.com/track/4rTuWxrQOGVyk1TWl3qsbO",
+      "youtube": "https://www.youtube.com/watch?v=4RTU0wwaJck"
     },
     "s_nuestro-dios": {
       "title": "Nuestro Dios",
@@ -922,9 +958,10 @@
       "cover": "data/covers/el-dios-que-adoramos.jpg",
       "lyrics": "",
       "createdAt": "2026-12-01T18:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
+      "updatedAt": "2026-12-20T23:00:00.000Z",
       "chords": "https://drive.google.com/file/d/1pOAJ0E-GNI50qv2VqzLmXOUm9Dh0uS5o/view?usp=drivesdk",
-      "spotify": "https://open.spotify.com/track/0AtaoILR4DJyqlsjDBpzv8"
+      "spotify": "https://open.spotify.com/track/0AtaoILR4DJyqlsjDBpzv8",
+      "youtube": "https://www.youtube.com/watch?v=KA_svv5diQQ"
     },
     "s_la-bondad-de-dios": {
       "title": "La bondad de Dios",
@@ -942,9 +979,10 @@
       "link": "https://www.secuencias.com/songs/Church-Of-The-City/La-Bondad-De-Dios/La-Bondad-De-Dios/overview/",
       "lyrics": "",
       "createdAt": "2026-12-01T18:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
+      "updatedAt": "2026-12-20T23:00:00.000Z",
       "chords": "https://drive.google.com/file/d/1mJ3XCAuAZdltVkvUCVMwOneo0KoiNWgN/view?usp=drivesdk",
-      "spotify": "https://open.spotify.com/track/3feWC4iQUr9xllyiVh3BQh"
+      "spotify": "https://open.spotify.com/track/3feWC4iQUr9xllyiVh3BQh",
+      "youtube": "https://www.youtube.com/watch?v=x7-N_Wua9XE"
     },
     "s_al-mundo-paz-hay-libertad": {
       "title": "Al mundo paz / Hay libertad (medley)",
@@ -1044,7 +1082,8 @@
       "link": "",
       "chords": "https://drive.google.com/file/d/13g2rUqHxPM1Qz9hVnrNyjlZxs8p6ZQ1d/view?usp=drivesdk",
       "createdAt": "2026-12-20T20:00:00.000Z",
-      "updatedAt": "2026-12-20T20:00:00.000Z"
+      "updatedAt": "2026-12-20T23:00:00.000Z",
+      "youtube": "https://www.youtube.com/watch?v=F14NdbxkCoA"
     },
     "s_nada-es-imposible": {
       "title": "Nada es imposible",
@@ -1062,9 +1101,10 @@
       "link": "",
       "chords": "https://drive.google.com/file/d/1xsnddb95JZGkozfuv86Ctzr7fOEKWhZp/view?usp=drivesdk",
       "createdAt": "2026-12-20T20:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
+      "updatedAt": "2026-12-20T23:00:00.000Z",
       "spotify": "https://open.spotify.com/track/5SrgjsUv7AxvI9pAmrvQmW",
-      "cover": "data/covers/periscopio.jpg"
+      "cover": "data/covers/periscopio.jpg",
+      "youtube": "https://www.youtube.com/watch?v=ic0y7OZP1r0"
     },
     "s_no-hay-otro-nombre": {
       "title": "No hay otro nombre",
@@ -1082,8 +1122,9 @@
       "link": "",
       "chords": "https://drive.google.com/file/d/1f2rZBUIa7XVEouNN0Lpao2fjnICgq5Gp/view?usp=drivesdk",
       "createdAt": "2026-12-20T20:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
-      "spotify": "https://open.spotify.com/track/4Y2d5k40CElMEq9S281IyA"
+      "updatedAt": "2026-12-20T23:00:00.000Z",
+      "spotify": "https://open.spotify.com/track/4Y2d5k40CElMEq9S281IyA",
+      "youtube": "https://www.youtube.com/watch?v=2BuifDijlFY"
     },
     "s_en-esto-creo": {
       "title": "En esto creo (El Credo)",
@@ -1102,8 +1143,9 @@
       "link": "",
       "chords": "https://drive.google.com/file/d/1kMoyL5IIHEbASsXoKtAQUQ_uxfVX5ejn/view?usp=drivesdk",
       "createdAt": "2026-12-20T20:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
-      "spotify": "https://open.spotify.com/track/04rC88C0aq6ZMChqFHsvrv"
+      "updatedAt": "2026-12-20T23:00:00.000Z",
+      "spotify": "https://open.spotify.com/track/04rC88C0aq6ZMChqFHsvrv",
+      "youtube": "https://www.youtube.com/watch?v=cJr1QVwnbNM"
     },
     "s_dios-imparable": {
       "title": "Dios imparable",
@@ -1121,8 +1163,9 @@
       "link": "",
       "chords": "https://drive.google.com/file/d/1PixTslmH9nUF7Vc2AJp67ANZbYDXLDm8/view?usp=drivesdk",
       "createdAt": "2026-12-20T20:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
-      "spotify": "https://open.spotify.com/track/4qpWZ9S0oMzlka1CQjFWNP"
+      "updatedAt": "2026-12-20T23:00:00.000Z",
+      "spotify": "https://open.spotify.com/track/4qpWZ9S0oMzlka1CQjFWNP",
+      "youtube": "https://www.youtube.com/watch?v=iOCCVPepUb8"
     },
     "s_te-amo-senor": {
       "title": "Te amo Señor",
@@ -1140,8 +1183,9 @@
       "link": "",
       "chords": "https://drive.google.com/file/d/1hDWVb6R3S1azy8927crGLIabYMS_Aag1/view?usp=drivesdk",
       "createdAt": "2026-12-20T20:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
-      "spotify": "https://open.spotify.com/track/1ppvtLp1dbCwls48a8j3L6"
+      "updatedAt": "2026-12-20T23:00:00.000Z",
+      "spotify": "https://open.spotify.com/track/1ppvtLp1dbCwls48a8j3L6",
+      "youtube": "https://www.youtube.com/watch?v=-xvFjAyzhCU"
     },
     "s_tu-fidelidad": {
       "title": "Tu fidelidad",
@@ -1158,8 +1202,9 @@
       "link": "",
       "chords": "https://drive.google.com/file/d/1-pMpnpn2ZIMZx2Xeh67o_9nG_Ap33Q8n/view?usp=drivesdk",
       "createdAt": "2026-12-20T20:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
-      "spotify": "https://open.spotify.com/track/47BagMbxr3VP3UFxUfO7I1"
+      "updatedAt": "2026-12-20T23:00:00.000Z",
+      "spotify": "https://open.spotify.com/track/47BagMbxr3VP3UFxUfO7I1",
+      "youtube": "https://www.youtube.com/watch?v=4dB5PIdHoVY"
     },
     "s_quiero-levantar-mis-manos": {
       "title": "Quiero levantar mis manos",
@@ -1177,8 +1222,9 @@
       "link": "",
       "chords": "https://drive.google.com/file/d/1KKyy-Pt6SBEeRiNu214I7lDDPaXDMJh4/view?usp=drivesdk",
       "createdAt": "2026-12-20T20:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
-      "spotify": "https://open.spotify.com/track/6hWGqINOOVlfAJG5k6WcwL"
+      "updatedAt": "2026-12-20T23:00:00.000Z",
+      "spotify": "https://open.spotify.com/track/6hWGqINOOVlfAJG5k6WcwL",
+      "youtube": "https://www.youtube.com/watch?v=iM-ehg40-VE"
     },
     "s_hay-poder": {
       "title": "Hay poder",
@@ -1196,8 +1242,9 @@
       "link": "",
       "chords": "https://drive.google.com/file/d/1TRO7qeYfxwR0Ncpqloq61Aop571z1TYx/view?usp=drivesdk",
       "createdAt": "2026-12-20T20:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
-      "spotify": "https://open.spotify.com/track/17uyhiOhR8ll5iNV1WDEli"
+      "updatedAt": "2026-12-20T23:00:00.000Z",
+      "spotify": "https://open.spotify.com/track/17uyhiOhR8ll5iNV1WDEli",
+      "youtube": "https://www.youtube.com/watch?v=-OeD3Em6Zbc"
     },
     "s_el-amor-de-cristo": {
       "title": "El amor de Cristo",
@@ -1215,9 +1262,10 @@
       "link": "",
       "chords": "https://drive.google.com/file/d/1HI3LzW4aP2hQuOvi9PRFS3zNTMvxW-PU/view?usp=drivesdk",
       "createdAt": "2026-12-20T20:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
+      "updatedAt": "2026-12-20T23:00:00.000Z",
       "cover": "data/covers/la-salvacion-es-del-senor.jpg",
-      "spotify": "https://open.spotify.com/track/4g64FmDjKyLLo2ztUfe1t0"
+      "spotify": "https://open.spotify.com/track/4g64FmDjKyLLo2ztUfe1t0",
+      "youtube": "https://www.youtube.com/watch?v=wnGy0MEbxrM"
     },
     "s_en-ti-confia-mi-corazon": {
       "title": "En ti confía mi corazón",
@@ -1253,8 +1301,9 @@
       "link": "",
       "chords": "https://drive.google.com/file/d/1wAbc8AFXDJoBjFNEf6RZJw2XmepJOwjo/view?usp=drivesdk",
       "createdAt": "2026-12-20T20:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
-      "spotify": "https://open.spotify.com/track/776JWgzwNZsCnnRD2pnDmh"
+      "updatedAt": "2026-12-20T23:00:00.000Z",
+      "spotify": "https://open.spotify.com/track/776JWgzwNZsCnnRD2pnDmh",
+      "youtube": "https://www.youtube.com/watch?v=OZIqdhelEB0"
     },
     "s_la-gloria-de-la-cruz": {
       "title": "La gloria de la cruz",
@@ -1272,9 +1321,10 @@
       "link": "",
       "chords": "https://drive.google.com/file/d/1HTvwPtXbDoxiFOwIWMzE7DpgOzYTk1Fg/view?usp=drivesdk",
       "createdAt": "2026-12-20T20:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
+      "updatedAt": "2026-12-20T23:00:00.000Z",
       "cover": "data/covers/el-dios-que-adoramos.jpg",
-      "spotify": "https://open.spotify.com/track/2acsok1RxieGScvCTWheY6"
+      "spotify": "https://open.spotify.com/track/2acsok1RxieGScvCTWheY6",
+      "youtube": "https://www.youtube.com/watch?v=MPwU0ZqE3Uk"
     },
     "s_recordamos-hoy": {
       "title": "Recordamos hoy (Canción de comunión)",
@@ -1292,9 +1342,10 @@
       "link": "",
       "chords": "https://drive.google.com/file/d/1lzsw_9rq12eifY15ZMTTSTx-6eKhSoMg/view?usp=drivesdk",
       "createdAt": "2026-12-20T20:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
+      "updatedAt": "2026-12-20T23:00:00.000Z",
       "spotify": "https://open.spotify.com/track/5OabDYvOAtAjmxjHeByPRB",
-      "cover": "data/covers/vivir-es-cristo.jpg"
+      "cover": "data/covers/vivir-es-cristo.jpg",
+      "youtube": "https://www.youtube.com/watch?v=FzGmW472MzI"
     },
     "s_que-seria-de-mi": {
       "title": "Qué sería de mí",
@@ -1312,8 +1363,9 @@
       "link": "",
       "chords": "https://drive.google.com/file/d/1zg3lOqbDfJ2KKW2i3Lso8561aEDGRuq5/view?usp=drivesdk",
       "createdAt": "2026-12-20T20:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
-      "spotify": "https://open.spotify.com/track/1eEr9lLjfMl9c0gGkoeoaZ"
+      "updatedAt": "2026-12-20T23:00:00.000Z",
+      "spotify": "https://open.spotify.com/track/1eEr9lLjfMl9c0gGkoeoaZ",
+      "youtube": "https://www.youtube.com/watch?v=8dz4_FcCDg0"
     },
     "s_hermoso-nombre": {
       "title": "Hermoso Nombre",
@@ -1331,8 +1383,9 @@
       "link": "",
       "chords": "https://drive.google.com/file/d/1UyXBOwaC68bl8emSdpo-3lYzf8pn5dRr/view?usp=drivesdk",
       "createdAt": "2026-12-20T20:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
-      "spotify": "https://open.spotify.com/track/0GrX0UaQxp8LZMbDNBEAcS"
+      "updatedAt": "2026-12-20T23:00:00.000Z",
+      "spotify": "https://open.spotify.com/track/0GrX0UaQxp8LZMbDNBEAcS",
+      "youtube": "https://www.youtube.com/watch?v=ZoKsBeoEW18"
     },
     "s_rey-de-gloria": {
       "title": "Rey de gloria (¿Quién rompe el poder del pecado?)",
@@ -1350,8 +1403,9 @@
       "link": "",
       "chords": "https://drive.google.com/file/d/1LYH83XTk0J01gVT-kqXW-mPcZy_S4GxK/view?usp=drivesdk",
       "createdAt": "2026-12-20T20:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
-      "spotify": "https://open.spotify.com/track/3W8qE6zlOTCOTWzKPxaDNu"
+      "updatedAt": "2026-12-20T23:00:00.000Z",
+      "spotify": "https://open.spotify.com/track/3W8qE6zlOTCOTWzKPxaDNu",
+      "youtube": "https://www.youtube.com/watch?v=0pOVNIsyIXM"
     },
     "s_eres-todopoderoso": {
       "title": "Eres todopoderoso",
@@ -1369,8 +1423,9 @@
       "link": "",
       "chords": "https://drive.google.com/file/d/1nPKW5rubItkk8HyezhMCwPnESzJyvG3W/view?usp=drivesdk",
       "createdAt": "2026-12-20T20:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
-      "spotify": "https://open.spotify.com/track/5WaVwloIYHm95mNQnrfyZT"
+      "updatedAt": "2026-12-20T23:00:00.000Z",
+      "spotify": "https://open.spotify.com/track/5WaVwloIYHm95mNQnrfyZT",
+      "youtube": "https://www.youtube.com/watch?v=C4DqvUby9B0"
     },
     "s_por-siempre-vino-nuevo": {
       "title": "Por siempre (Dios es fuerte)",
@@ -1388,8 +1443,9 @@
       "link": "",
       "chords": "https://drive.google.com/file/d/1isnP8jnADFoRyQwH1RPgmVkfOFnPqUTy/view?usp=drivesdk",
       "createdAt": "2026-12-20T20:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
-      "spotify": "https://open.spotify.com/track/3MykbCEwwGczAQzRqtSB1N"
+      "updatedAt": "2026-12-20T23:00:00.000Z",
+      "spotify": "https://open.spotify.com/track/3MykbCEwwGczAQzRqtSB1N",
+      "youtube": "https://www.youtube.com/watch?v=GQiZe6wxwPA"
     },
     "s_santo-por-siempre": {
       "title": "Santo por siempre",
@@ -1428,9 +1484,10 @@
       "link": "",
       "chords": "https://drive.google.com/file/d/1iuK_GNpkZ2Kl3dQMe5jaHY5x7CQu0T3V/view?usp=drivesdk",
       "createdAt": "2026-12-20T20:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
+      "updatedAt": "2026-12-20T23:00:00.000Z",
       "cover": "data/covers/la-salvacion-es-del-senor.jpg",
-      "spotify": "https://open.spotify.com/track/5s08SV9ttyHrIj4f2M4uBw"
+      "spotify": "https://open.spotify.com/track/5s08SV9ttyHrIj4f2M4uBw",
+      "youtube": "https://www.youtube.com/watch?v=h19Y80rjLKk"
     },
     "s_a-el-el-alto-y-sublime": {
       "title": "A Él, el alto y sublime",
@@ -1448,8 +1505,9 @@
       "link": "",
       "chords": "https://drive.google.com/file/d/1d1oSRWiON86cN2PbWxM6zG5Mopa5uu7P/view?usp=drivesdk",
       "createdAt": "2026-12-20T20:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
-      "spotify": "https://open.spotify.com/track/4GkxPNvoy1TYBQZ5g9L5m9"
+      "updatedAt": "2026-12-20T23:00:00.000Z",
+      "spotify": "https://open.spotify.com/track/4GkxPNvoy1TYBQZ5g9L5m9",
+      "youtube": "https://www.youtube.com/watch?v=DFMfxhrxyfQ"
     },
     "s_hay-libertad": {
       "title": "Hay libertad",
@@ -1467,9 +1525,10 @@
       "link": "",
       "chords": "https://drive.google.com/file/d/17nyFGI5_o_z5mnh-gJUrHWf2zJtuyew5/view?usp=drivesdk",
       "createdAt": "2026-12-20T20:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
+      "updatedAt": "2026-12-20T23:00:00.000Z",
       "cover": "data/covers/la-salvacion-es-del-senor.jpg",
-      "spotify": "https://open.spotify.com/track/3twlf8a1oiZ8WZT8Hdkc0X"
+      "spotify": "https://open.spotify.com/track/3twlf8a1oiZ8WZT8Hdkc0X",
+      "youtube": "https://www.youtube.com/watch?v=UdZSJOpPm7I"
     },
     "s_venga-a-mi-el-pecador": {
       "title": "Venga a mí el pecador",
@@ -1505,8 +1564,9 @@
       "link": "",
       "chords": "https://drive.google.com/file/d/1cWaUaWdTTtmF1m_oCqff6W_N3m8shGrO/view?usp=drivesdk",
       "createdAt": "2026-12-20T20:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
-      "spotify": "https://open.spotify.com/track/2gqWcdN7CIZpGBnbp17ljJ"
+      "updatedAt": "2026-12-20T23:00:00.000Z",
+      "spotify": "https://open.spotify.com/track/2gqWcdN7CIZpGBnbp17ljJ",
+      "youtube": "https://www.youtube.com/watch?v=Z3btSnCZ3e4"
     },
     "s_por-siempre-forever": {
       "title": "Por siempre (Forever)",
@@ -1524,7 +1584,8 @@
       "link": "",
       "chords": "https://drive.google.com/file/d/1bYo4A66UvuyjeHzX_brH2MCUAsGVq8mn/view?usp=drivesdk",
       "createdAt": "2026-12-20T20:00:00.000Z",
-      "updatedAt": "2026-12-20T20:00:00.000Z"
+      "updatedAt": "2026-12-20T23:00:00.000Z",
+      "youtube": "https://www.youtube.com/watch?v=tPEYRWKMX4g"
     },
     "s_jesus-el-mesias": {
       "title": "Jesús el Mesías",
@@ -1542,8 +1603,9 @@
       "link": "",
       "chords": "https://drive.google.com/file/d/11p026LYym1EYSmsAM9GzCxiSN_boOYer/view?usp=drivesdk",
       "createdAt": "2026-12-20T20:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
-      "spotify": "https://open.spotify.com/track/7rAAGtz0CJtU9T3tTBleph"
+      "updatedAt": "2026-12-20T23:00:00.000Z",
+      "spotify": "https://open.spotify.com/track/7rAAGtz0CJtU9T3tTBleph",
+      "youtube": "https://www.youtube.com/watch?v=yBQJBc5OgC4"
     },
     "s_nadie-es-como-tu": {
       "title": "Nadie es como tú",
@@ -1561,8 +1623,9 @@
       "link": "",
       "chords": "https://drive.google.com/file/d/1JBCZyMKsJrC7OnV1BD9Xbd1iS2ITAHvI/view?usp=drivesdk",
       "createdAt": "2026-12-20T20:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
-      "spotify": "https://open.spotify.com/track/5xaUv942W5N72anssoPr9H"
+      "updatedAt": "2026-12-20T23:00:00.000Z",
+      "spotify": "https://open.spotify.com/track/5xaUv942W5N72anssoPr9H",
+      "youtube": "https://www.youtube.com/watch?v=fHEx5XJvFGk"
     },
     "s_a-ti-la-gloria": {
       "title": "A ti la gloria",
@@ -1580,9 +1643,10 @@
       "link": "",
       "chords": "https://drive.google.com/file/d/1fwXGrjdX51SWmhj_HktUh90hp1oTmJ9d/view?usp=drivesdk",
       "createdAt": "2026-12-20T20:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
+      "updatedAt": "2026-12-20T23:00:00.000Z",
       "cover": "data/covers/la-salvacion-es-del-senor.jpg",
-      "spotify": "https://open.spotify.com/track/04iitc8fZTrJGHm1kSSpBD"
+      "spotify": "https://open.spotify.com/track/04iitc8fZTrJGHm1kSSpBD",
+      "youtube": "https://www.youtube.com/watch?v=6p6ZQHrPBRY"
     },
     "s_mi-roca": {
       "title": "Mi roca",
@@ -1600,8 +1664,9 @@
       "link": "",
       "chords": "https://drive.google.com/file/d/1VkCwd4QHWzct2_tSktsPYrzHyFlDx_2s/view?usp=drivesdk",
       "createdAt": "2026-12-20T20:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
-      "spotify": "https://open.spotify.com/track/0uWJcy1hy8vQHg73rx04km"
+      "updatedAt": "2026-12-20T23:00:00.000Z",
+      "spotify": "https://open.spotify.com/track/0uWJcy1hy8vQHg73rx04km",
+      "youtube": "https://www.youtube.com/watch?v=m-eLxibV9QM"
     },
     "s_quien-como-el-senor": {
       "title": "Quién como el Señor",
@@ -1638,9 +1703,10 @@
       "link": "",
       "chords": "https://drive.google.com/file/d/1WnPU9-W3vV68AQUwNygqrlyvgLXsKzfF/view?usp=drivesdk",
       "createdAt": "2026-12-20T20:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
+      "updatedAt": "2026-12-20T23:00:00.000Z",
       "spotify": "https://open.spotify.com/track/4d2yn7HssanhodJokHPQuT",
-      "cover": "data/covers/periscopio.jpg"
+      "cover": "data/covers/periscopio.jpg",
+      "youtube": "https://www.youtube.com/watch?v=pKJNL_f-AsA"
     },
     "s_glorioso-intercambio": {
       "title": "Glorioso intercambio",
@@ -1658,9 +1724,10 @@
       "link": "",
       "chords": "https://drive.google.com/file/d/1CP1gfzVjo-5EMKS_lXhYReB_59Rkg2t-/view?usp=drivesdk",
       "createdAt": "2026-12-20T20:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
+      "updatedAt": "2026-12-20T23:00:00.000Z",
       "spotify": "https://open.spotify.com/track/0CbghvhJNZIW8S3lKjtko8",
-      "cover": "data/covers/la-salvacion-es-del-senor.jpg"
+      "cover": "data/covers/la-salvacion-es-del-senor.jpg",
+      "youtube": "https://www.youtube.com/watch?v=uwt0CLaGBPM"
     },
     "s_digno-es-el-senor": {
       "title": "Digno es el Señor",
@@ -1678,8 +1745,9 @@
       "link": "",
       "chords": "https://drive.google.com/file/d/1tCAtpZEaykWKSzg6QLl47ucOBh7_xww8/view?usp=drivesdk",
       "createdAt": "2026-12-20T20:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
-      "spotify": "https://open.spotify.com/track/65FKH4FjheyvD4HT1dx02P"
+      "updatedAt": "2026-12-20T23:00:00.000Z",
+      "spotify": "https://open.spotify.com/track/65FKH4FjheyvD4HT1dx02P",
+      "youtube": "https://www.youtube.com/watch?v=Z5mrn6Q50co"
     },
     "s_rey-de-reyes-te-adoramos": {
       "title": "Rey de reyes, te adoramos",
@@ -1715,8 +1783,9 @@
       "link": "",
       "chords": "https://drive.google.com/file/d/1g50v-40pZVY-0uXmYyzZn90V-vLZtINQ/view?usp=drivesdk",
       "createdAt": "2026-12-20T20:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
-      "spotify": "https://open.spotify.com/track/5eXnclogM8264H3lkRW9kU"
+      "updatedAt": "2026-12-20T23:00:00.000Z",
+      "spotify": "https://open.spotify.com/track/5eXnclogM8264H3lkRW9kU",
+      "youtube": "https://www.youtube.com/watch?v=K2bY7T00VFs"
     },
     "s_the-anthem": {
       "title": "The Anthem",
@@ -1734,8 +1803,9 @@
       "link": "",
       "chords": "https://drive.google.com/file/d/1jTJ7um067bZgps-_TQHEXprTqN5QOeCL/view?usp=drivesdk",
       "createdAt": "2026-12-20T20:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
-      "spotify": "https://open.spotify.com/track/0Pax64xY26opeGwgsgZpAP"
+      "updatedAt": "2026-12-20T23:00:00.000Z",
+      "spotify": "https://open.spotify.com/track/0Pax64xY26opeGwgsgZpAP",
+      "youtube": "https://www.youtube.com/watch?v=OfgIfy7UXm4"
     },
     "s_te-exaltamos": {
       "title": "Señor, te exaltamos",
@@ -1752,8 +1822,9 @@
       "link": "",
       "chords": "https://drive.google.com/file/d/154oZxUAPLtrFfbeq92g7o_4uOd8q8Pii/view?usp=drivesdk",
       "createdAt": "2026-12-20T20:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
-      "spotify": "https://open.spotify.com/track/4tbVRfnEc1PymVh3NHhOJc"
+      "updatedAt": "2026-12-20T23:00:00.000Z",
+      "spotify": "https://open.spotify.com/track/4tbVRfnEc1PymVh3NHhOJc",
+      "youtube": "https://www.youtube.com/watch?v=Dl2FaJcSRTk"
     },
     "s_senor-eres-fiel": {
       "title": "Señor, eres fiel",
@@ -1771,8 +1842,9 @@
       "link": "",
       "chords": "https://drive.google.com/file/d/1bklE0DSSsorSnlEEYBS9qaUHAaYSJURJ/view?usp=drivesdk",
       "createdAt": "2026-12-20T20:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
-      "spotify": "https://open.spotify.com/track/0eoK5ON5eOsThNl3oFmmWY"
+      "updatedAt": "2026-12-20T23:00:00.000Z",
+      "spotify": "https://open.spotify.com/track/0eoK5ON5eOsThNl3oFmmWY",
+      "youtube": "https://www.youtube.com/watch?v=3flRS7q1B_E"
     },
     "s_enviame": {
       "title": "Envíame",
@@ -1790,9 +1862,10 @@
       "link": "",
       "chords": "https://drive.google.com/file/d/1CwIp2AObXh_9am4zooXbAwSqM6H6Xevz/view?usp=drivesdk",
       "createdAt": "2026-12-20T20:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
+      "updatedAt": "2026-12-20T23:00:00.000Z",
       "cover": "data/covers/la-salvacion-es-del-senor.jpg",
-      "spotify": "https://open.spotify.com/track/2sKfI1KVoVMKrz9Mynj2Ma"
+      "spotify": "https://open.spotify.com/track/2sKfI1KVoVMKrz9Mynj2Ma",
+      "youtube": "https://www.youtube.com/watch?v=4rySg8MSSwI"
     },
     "s_de-tal-manera": {
       "title": "De tal manera",
@@ -1810,8 +1883,9 @@
       "link": "",
       "chords": "https://drive.google.com/file/d/1dtaBxDazozQSDmGXsqMmSNpSBeaecm1B/view?usp=drivesdk",
       "createdAt": "2026-12-20T20:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
-      "spotify": "https://open.spotify.com/track/16U7geOUCbpaVmQ9ILpyfa"
+      "updatedAt": "2026-12-20T23:00:00.000Z",
+      "spotify": "https://open.spotify.com/track/16U7geOUCbpaVmQ9ILpyfa",
+      "youtube": "https://www.youtube.com/watch?v=ieoL39THqS8"
     },
     "s_santa-la-noche": {
       "title": "Santa la noche",
@@ -1847,8 +1921,9 @@
       "link": "",
       "chords": "https://drive.google.com/file/d/1RIS350Jo9dq0JLnVvpBOXAaEqrwpa93w/view?usp=drivesdk",
       "createdAt": "2026-12-20T20:00:00.000Z",
-      "updatedAt": "2026-12-20T22:00:00.000Z",
-      "spotify": "https://open.spotify.com/track/6Nh5YMjF5RRlIvPOb4OIx9"
+      "updatedAt": "2026-12-20T23:00:00.000Z",
+      "spotify": "https://open.spotify.com/track/6Nh5YMjF5RRlIvPOb4OIx9",
+      "youtube": "https://www.youtube.com/watch?v=4kJ7Vv1Hh4c"
     }
   },
   "services": {
