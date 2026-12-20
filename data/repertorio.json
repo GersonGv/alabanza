@@ -1,6 +1,6 @@
 {
   "app": "repertorio-alabanza",
-  "exportedAt": "2026-12-20T18:00:00.000Z",
+  "exportedAt": "2026-12-20T19:00:00.000Z",
   "songs": {
     "s_cristo-nuestra-gloria": {
       "artist": "Gracia Soberana Música feat. Jonathan & Sarah Jerez (David Zimmer, Nathan Stiff)",
@@ -19,7 +19,8 @@
       ],
       "timeSig": "4/4",
       "title": "Cristo nuestra gloria",
-      "updatedAt": "2026-11-25T00:00:00.000Z"
+      "updatedAt": "2026-12-20T19:00:00.000Z",
+      "chords": "https://drive.google.com/file/d/19Taz5LDTOb5rN9k38IyFe5oBccOyUDip/view?usp=drivesdk"
     },
     "s_cuan-firme-cimiento": {
       "artist": "Gracia Soberana Música (himno tradicional)",
@@ -38,7 +39,8 @@
       ],
       "timeSig": "4/4",
       "title": "Cuán firme cimiento",
-      "updatedAt": "2026-11-25T00:00:00.000Z"
+      "updatedAt": "2026-12-20T19:00:00.000Z",
+      "chords": "https://drive.google.com/file/d/1SuRmWQ86SScCvysgmenQYpmiL2i5A7lK/view?usp=drivesdk"
     },
     "s_dame-a-cristo": {
       "artist": "Jonathan & Sarah Jerez",
@@ -57,7 +59,8 @@
       ],
       "timeSig": "",
       "title": "Dame a Cristo",
-      "updatedAt": "2026-11-25T00:00:00.000Z"
+      "updatedAt": "2026-12-20T19:00:00.000Z",
+      "chords": "https://drive.google.com/file/d/1B05nZAkHms8CEB9gDots20VzrI4rZAaN/view?usp=drivesdk"
     },
     "s_digno-para-siempre": {
       "artist": "Para Su Gloria",
@@ -76,7 +79,8 @@
       ],
       "timeSig": "",
       "title": "Digno para siempre",
-      "updatedAt": "2026-11-25T00:00:00.000Z"
+      "updatedAt": "2026-12-20T19:00:00.000Z",
+      "chords": "https://drive.google.com/file/d/14kuCeDr7WHwytNy4vmLs_lb9D6zqHEQ0/view?usp=drivesdk"
     },
     "s_el-digno-dios": {
       "artist": "Alfarero",
@@ -95,7 +99,8 @@
       ],
       "timeSig": "4/4",
       "title": "El digno Dios",
-      "updatedAt": "2026-11-25T00:00:00.000Z"
+      "updatedAt": "2026-12-20T19:00:00.000Z",
+      "chords": "https://drive.google.com/file/d/1t1OCMJ-fg6YXrLvqx_5bwLkfr5y1ga1b/view?usp=drivesdk"
     },
     "s_el-dios-que-adoramos": {
       "artist": "Adoración La IBI & Sovereign Grace Music (Jonathan Jerez)",
@@ -173,7 +178,8 @@
       ],
       "timeSig": "4/4",
       "title": "Gracia más grande",
-      "updatedAt": "2026-11-25T00:00:00.000Z"
+      "updatedAt": "2026-12-20T19:00:00.000Z",
+      "chords": "https://drive.google.com/file/d/1NuBpzowJ1K0Av4O610bb1MYnU_L9M6Je/view?usp=drivesdk"
     },
     "s_jesucristo-basta": {
       "artist": "Un Corazón",
@@ -192,7 +198,8 @@
       ],
       "timeSig": "4/4",
       "title": "Jesucristo basta",
-      "updatedAt": "2026-11-25T00:00:00.000Z"
+      "updatedAt": "2026-12-20T19:00:00.000Z",
+      "chords": "https://drive.google.com/file/d/1F0HDChV8RWV1u4rGJ3SCTmYTj5XF3AKf/view?usp=drivesdk"
     },
     "s_la-salvacion-es-del-senor": {
       "artist": "Adoración La IBI",
@@ -211,7 +218,8 @@
       ],
       "timeSig": "4/4",
       "title": "La salvación es del Señor",
-      "updatedAt": "2026-11-25T00:00:00.000Z"
+      "updatedAt": "2026-12-20T19:00:00.000Z",
+      "chords": "https://drive.google.com/file/d/1VGc0vBtqQx9gb8cTX_JOMJBkTWIu4BfA/view?usp=drivesdk"
     },
     "s_mi-alma-esperara": {
       "artist": "Gracia Soberana Música feat. Jonathan & Sarah Jerez (Keaton Bunting, Bob Kauflin)",
@@ -230,7 +238,8 @@
       ],
       "timeSig": "6/8",
       "title": "Mi alma esperará",
-      "updatedAt": "2026-11-25T00:00:00.000Z"
+      "updatedAt": "2026-12-20T19:00:00.000Z",
+      "chords": "https://drive.google.com/file/d/1jquEyQeGfndDKMo_M1p4uAPQiN80PdiX/view?usp=drivesdk"
     },
     "s_mi-alma-te-canta": {
       "artist": "Adoración La IBI",
@@ -271,7 +280,8 @@
       ],
       "timeSig": "4/4",
       "title": "Mi esperanza está en Jesús",
-      "updatedAt": "2026-11-25T00:00:00.000Z"
+      "updatedAt": "2026-12-20T19:00:00.000Z",
+      "chords": "https://drive.google.com/file/d/1fVXd9PFS0VA82U4_q1Guf9qgQhkluFDO/view?usp=drivesdk"
     },
     "s_nada-en-la-tierra": {
       "artist": "Adoración La IBI",
@@ -290,7 +300,8 @@
       ],
       "timeSig": "4/4",
       "title": "Nada en la tierra",
-      "updatedAt": "2026-11-25T00:00:00.000Z"
+      "updatedAt": "2026-12-20T19:00:00.000Z",
+      "chords": "https://drive.google.com/file/d/15wVRBHJ05gSSfYZvLJsoj8RVOBTXmb_6/view?usp=drivesdk"
     },
     "s_no-soy-yo-sino-cristo-en-mi": {
       "artist": "Doulos (Jonny Robinson, Rich Thompson, Michael Farren)",
@@ -310,7 +321,8 @@
       ],
       "timeSig": "",
       "title": "No soy yo, sino Cristo en mí",
-      "updatedAt": "2026-11-25T00:00:00.000Z"
+      "updatedAt": "2026-12-20T19:00:00.000Z",
+      "chords": "https://drive.google.com/file/d/1Ga1jCBmsAETDADOvRVbiKIjkst8N28mx/view?usp=drivesdk"
     },
     "s_nombre-sobre-todo": {
       "artist": "Adoración La IBI & Sovereign Grace Music",
@@ -329,7 +341,8 @@
       ],
       "timeSig": "4/4",
       "title": "Nombre sobre todo",
-      "updatedAt": "2026-11-25T00:00:00.000Z"
+      "updatedAt": "2026-12-20T19:00:00.000Z",
+      "chords": "https://drive.google.com/file/d/1019iQktySQIND_FqQCPC6CJuZdf2ovfw/view?usp=drivesdk"
     },
     "s_pon-tu-mirada": {
       "artist": "Gracia Soberana Música feat. Jonathan & Sarah Jerez (George Romanacce, Nathan Stiff, Nic Trout, Kevin Winebarger)",
@@ -349,7 +362,8 @@
       ],
       "timeSig": "6/8",
       "title": "Pon tu mirada",
-      "updatedAt": "2026-11-25T00:00:00.000Z"
+      "updatedAt": "2026-12-20T19:00:00.000Z",
+      "chords": "https://drive.google.com/file/d/1uFWj2K2twEIHfyo28jzEomNuBYvkLfJu/view?usp=drivesdk"
     },
     "s_por-todo-el-mundo": {
       "artist": "Conferencia Expositores (Keith Getty, Stuart Townend)",
@@ -388,7 +402,8 @@
       ],
       "timeSig": "",
       "title": "Su gracia es mayor",
-      "updatedAt": "2026-11-25T00:00:00.000Z"
+      "updatedAt": "2026-12-20T19:00:00.000Z",
+      "chords": "https://drive.google.com/file/d/1cls5aSy5CGmBvhx60wxAy_y5IGU4aoGW/view?usp=drivesdk"
     },
     "s_todo-lo-que-creo-el-rey": {
       "artist": "Gracia Soberana Música (arreglo de Jonathan y Ryan Baird)",
@@ -407,7 +422,8 @@
       ],
       "timeSig": "4/4",
       "title": "Todo lo que creó el Rey",
-      "updatedAt": "2026-11-25T00:00:00.000Z"
+      "updatedAt": "2026-12-20T19:00:00.000Z",
+      "chords": "https://drive.google.com/file/d/1rG8-gzmwMkg9RDY1QcI-PtfYq6N1B3eM/view?usp=drivesdk"
     },
     "s_tu-eres-santo": {
       "artist": "Adoración La IBI",
@@ -426,7 +442,8 @@
       ],
       "timeSig": "",
       "title": "Tú eres santo",
-      "updatedAt": "2026-11-25T00:00:00.000Z"
+      "updatedAt": "2026-12-20T19:00:00.000Z",
+      "chords": "https://drive.google.com/file/d/11stShlAlhELqjlnN1qMyUFyeVnIhFjJR/view?usp=drivesdk"
     },
     "s_vasijas-rotas": {
       "artist": "Hillsong en Español (Joel Houston, Jonas Myrin)",
@@ -446,7 +463,8 @@
       ],
       "timeSig": "4/4",
       "title": "Vasijas rotas (Sublime Gracia)",
-      "updatedAt": "2026-11-25T00:00:00.000Z"
+      "updatedAt": "2026-12-20T19:00:00.000Z",
+      "chords": "https://drive.google.com/file/d/1DC_oXQKhuAorfBiVXeBr-KL3aE7lpvI1/view?usp=drivesdk"
     },
     "s_venid-glorificad-a-dios": {
       "artist": "Gracia Soberana Música (Bob Kauflin, Tim Chester)",
@@ -465,7 +483,8 @@
       ],
       "timeSig": "6/8",
       "title": "Venid, glorificad a Dios",
-      "updatedAt": "2026-11-25T00:00:00.000Z"
+      "updatedAt": "2026-12-20T19:00:00.000Z",
+      "chords": "https://drive.google.com/file/d/1kxRFmYELtxKblkPbhP9Dlzy_X-zSEvyW/view?usp=drivesdk"
     },
     "s_te-doy-gracias": {
       "title": "Te doy gracias",
@@ -523,7 +542,8 @@
       "link": "https://www.multitracks.com/songs/Adoracion-La-IBI/Mirare-Al-Rey/Lavada-Por-Siempre/",
       "createdAt": "2026-12-01T12:00:00.000Z",
       "cover": "data/covers/mirare-al-rey.jpg",
-      "updatedAt": "2026-12-01T12:00:00.000Z"
+      "updatedAt": "2026-12-20T19:00:00.000Z",
+      "chords": "https://drive.google.com/file/d/1AJvVf7oJVdka7Y8S4u-f-g9lCpBtpkEu/view?usp=drivesdk"
     },
     "s_al-que-es-digno": {
       "title": "Al que es digno",
@@ -541,7 +561,8 @@
       "link": "https://songbpm.com/@marcos-witt/al-que-es-digno",
       "lyrics": "",
       "createdAt": "2026-12-01T13:00:00.000Z",
-      "updatedAt": "2026-12-01T13:00:00.000Z"
+      "updatedAt": "2026-12-20T19:00:00.000Z",
+      "chords": "https://drive.google.com/file/d/15a40mNB5rcBRxrguS_kPLfqTgMH1BXEQ/view?usp=drivesdk"
     },
     "s_te-alabare-mi-buen-jesus": {
       "title": "Te alabaré mi buen Jesús",
@@ -559,7 +580,8 @@
       "link": "https://tunebat.com/Info/Te-Alabar-mi-Buen-Jes-s-Danilo-Montero/276bAkEjn6stlbAHQtynLz",
       "lyrics": "",
       "createdAt": "2026-12-01T13:00:00.000Z",
-      "updatedAt": "2026-12-01T13:00:00.000Z"
+      "updatedAt": "2026-12-20T19:00:00.000Z",
+      "chords": "https://drive.google.com/file/d/1ZPCDVbKy92OTaMEEK87RI4esKsQqFlyv/view?usp=drivesdk"
     },
     "s_gracias-marcos-witt": {
       "title": "Gracias",
@@ -616,7 +638,8 @@
       "cover": "data/covers/el-dios-que-adoramos.jpg",
       "lyrics": "",
       "createdAt": "2026-12-01T14:00:00.000Z",
-      "updatedAt": "2026-12-01T14:00:00.000Z"
+      "updatedAt": "2026-12-20T19:00:00.000Z",
+      "chords": "https://drive.google.com/file/d/1rQLzuRv6MlVDyALQ0181nS6cMRY5WrMe/view?usp=drivesdk"
     },
     "s_mirare-al-rey": {
       "title": "Miraré al Rey",
@@ -635,7 +658,8 @@
       "cover": "data/covers/mirare-al-rey.jpg",
       "lyrics": "",
       "createdAt": "2026-12-01T14:00:00.000Z",
-      "updatedAt": "2026-12-01T14:00:00.000Z"
+      "updatedAt": "2026-12-20T19:00:00.000Z",
+      "chords": "https://drive.google.com/file/d/1y7ya2M4Gkrxu5z0uDEygp6OiiQ_VHLmc/view?usp=drivesdk"
     },
     "s_gracia-y-paz": {
       "title": "Gracia y paz",
@@ -669,12 +693,13 @@
         "soberanía de Dios",
         "alabanza"
       ],
-      "notes": "Álbum El Dios que adoramos (en vivo), 3:36. Tono Mi, 130 bpm (Multitracks y Chordify coinciden). No confundir con el sencillo \"Castillo fuerte es nuestro Dios\" de La IBI (2017, en Si y 6/8). Temas deducidos del título.",
+      "notes": "Álbum El Dios que adoramos (en vivo), 3:36. Tono Mi, 130 bpm (Multitracks y Chordify coinciden). No confundir con el sencillo \"Castillo fuerte es nuestro Dios\" de La IBI (2017, en Si y 6/8). Inspirada en \"A Mighty Fortress Is Our God\" (Lutero); música y letra de Steve y Vikki Cook (2012). La hoja de acordes del equipo confirma Mi y 130 bpm.",
       "link": "https://www.multitracks.com/songs/La-IBI-And-Sovereign-Grace-Music/El-Dios-Que-Adoramos/Castillo-Fuerte/",
       "cover": "data/covers/el-dios-que-adoramos.jpg",
       "lyrics": "",
       "createdAt": "2026-12-01T15:00:00.000Z",
-      "updatedAt": "2026-12-01T15:00:00.000Z"
+      "updatedAt": "2026-12-20T19:00:00.000Z",
+      "chords": "https://drive.google.com/file/d/1Ow5h4aNDFMELCHnBc3-YdY-moVfnSQHw/view?usp=drivesdk"
     },
     "s_dios-poderoso": {
       "title": "Dios poderoso",
@@ -693,7 +718,8 @@
       "cover": "data/covers/la-salvacion-es-del-senor.jpg",
       "lyrics": "",
       "createdAt": "2026-12-01T15:00:00.000Z",
-      "updatedAt": "2026-12-01T15:00:00.000Z"
+      "updatedAt": "2026-12-20T19:00:00.000Z",
+      "chords": "https://drive.google.com/file/d/1DESgqHOUSd8uCE82oPiHXkAT6bcI5Mi_/view?usp=drivesdk"
     },
     "s_un-siervo-para-tu-gloria": {
       "title": "Un siervo para tu gloria",
@@ -712,7 +738,8 @@
       "cover": "data/covers/el-dios-que-adoramos.jpg",
       "lyrics": "",
       "createdAt": "2026-12-01T16:00:00.000Z",
-      "updatedAt": "2026-12-01T16:00:00.000Z"
+      "updatedAt": "2026-12-20T19:00:00.000Z",
+      "chords": "https://drive.google.com/file/d/14d1HGj8Lv5quITBGuNJnbAQlwyadz3qk/view?usp=drivesdk"
     },
     "s_glorioso-eres-jesus": {
       "title": "Glorioso eres, Jesús",
@@ -731,7 +758,8 @@
       "cover": "data/covers/la-salvacion-es-del-senor.jpg",
       "lyrics": "",
       "createdAt": "2026-12-01T16:00:00.000Z",
-      "updatedAt": "2026-12-01T16:00:00.000Z"
+      "updatedAt": "2026-12-20T19:00:00.000Z",
+      "chords": "https://drive.google.com/file/d/1SCPKq2octGBBTv2T5cwryxfMVtrlNys6/view?usp=drivesdk"
     },
     "s_el-me-sostendra": {
       "title": "Él me sostendrá",
@@ -749,7 +777,8 @@
       "link": "https://musicstax.com/track/el-me-sostendra/44DP2clgGUL4nb8u2b4qIf",
       "lyrics": "",
       "createdAt": "2026-12-01T16:00:00.000Z",
-      "updatedAt": "2026-12-01T16:00:00.000Z"
+      "updatedAt": "2026-12-20T19:00:00.000Z",
+      "chords": "https://drive.google.com/file/d/1L150qd2k12eW2QTkOlcPpf2pa472ddwy/view?usp=drivesdk"
     },
     "s_vivir-es-cristo": {
       "title": "Vivir es Cristo",
@@ -768,7 +797,8 @@
       "cover": "data/covers/vivir-es-cristo.jpg",
       "lyrics": "",
       "createdAt": "2026-12-01T16:00:00.000Z",
-      "updatedAt": "2026-12-01T16:00:00.000Z"
+      "updatedAt": "2026-12-20T19:00:00.000Z",
+      "chords": "https://drive.google.com/file/d/15r47Z18c3ZanRR8ctdiHpEeK7kT1YmdX/view?usp=drivesdk"
     },
     "s_gracias-dios": {
       "title": "Gracias Dios",
@@ -848,7 +878,8 @@
       "cover": "data/covers/el-dios-que-adoramos.jpg",
       "lyrics": "",
       "createdAt": "2026-12-01T18:00:00.000Z",
-      "updatedAt": "2026-12-01T18:00:00.000Z"
+      "updatedAt": "2026-12-20T19:00:00.000Z",
+      "chords": "https://drive.google.com/file/d/1pOAJ0E-GNI50qv2VqzLmXOUm9Dh0uS5o/view?usp=drivesdk"
     },
     "s_la-bondad-de-dios": {
       "title": "La bondad de Dios",
