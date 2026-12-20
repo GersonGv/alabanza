@@ -1,6 +1,6 @@
 {
   "app": "repertorio-alabanza",
-  "exportedAt": "2026-12-20T20:00:00.000Z",
+  "exportedAt": "2026-12-20T21:00:00.000Z",
   "songs": {
     "s_cristo-nuestra-gloria": {
       "artist": "Gracia Soberana Música feat. Jonathan & Sarah Jerez (David Zimmer, Nathan Stiff)",
@@ -159,8 +159,10 @@
       ],
       "timeSig": "6/8",
       "title": "Gloria al Señor, poderoso",
-      "updatedAt": "2026-12-20T18:00:00.000Z",
-      "chords": "https://drive.google.com/file/d/1fmOa0vibK2IjSdtdcBdiJ2tTMyapdGM_/view?usp=drivesdk"
+      "updatedAt": "2026-12-20T21:00:00.000Z",
+      "chords": "https://drive.google.com/file/d/1fmOa0vibK2IjSdtdcBdiJ2tTMyapdGM_/view?usp=drivesdk",
+      "spotify": "https://open.spotify.com/track/0EPadFryxByBLFUEomMhLf",
+      "youtube": "https://www.youtube.com/watch?v=D8xcYU2cdyY"
     },
     "s_gracia-mas-grande": {
       "artist": "Jonathan & Sarah Jerez",
@@ -522,8 +524,10 @@
       "link": "https://sovereigngracemusic.s3.amazonaws.com/wp-content/uploads/20230821175407/sen%CC%83or_mi_redentor_y_roca-acu%CC%81stica-rec_d-chart.pdf",
       "createdAt": "2026-12-01T12:00:00.000Z",
       "cover": "data/covers/en-ti-esperamos.jpg",
-      "updatedAt": "2026-12-20T18:00:00.000Z",
-      "chords": "https://drive.google.com/file/d/1uo2r6jDwLEqGfER9QNWENY4JOp4bzJmY/view?usp=drivesdk"
+      "updatedAt": "2026-12-20T21:00:00.000Z",
+      "chords": "https://drive.google.com/file/d/1uo2r6jDwLEqGfER9QNWENY4JOp4bzJmY/view?usp=drivesdk",
+      "spotify": "https://open.spotify.com/track/3P2kCmX2AxI0MgDnBTPodF",
+      "youtube": "https://www.youtube.com/watch?v=JhCTJ1-NWRg"
     },
     "s_lavada-por-siempre": {
       "title": "Lavada por siempre",
@@ -678,8 +682,10 @@
       "cover": "data/covers/la-salvacion-es-del-senor.jpg",
       "lyrics": "",
       "createdAt": "2026-12-01T14:00:00.000Z",
-      "updatedAt": "2026-12-20T18:00:00.000Z",
-      "chords": "https://drive.google.com/file/d/1mTMJ1sYIHHvORhlhqUwLJZQtEUlZL9UF/view?usp=drivesdk"
+      "updatedAt": "2026-12-20T21:00:00.000Z",
+      "chords": "https://drive.google.com/file/d/1mTMJ1sYIHHvORhlhqUwLJZQtEUlZL9UF/view?usp=drivesdk",
+      "spotify": "https://open.spotify.com/track/1IkaW2S2SgeYbgcfpSxvxo",
+      "youtube": "https://www.youtube.com/watch?v=6nZg6gD6gQo"
     },
     "s_castillo-fuerte": {
       "title": "Castillo fuerte",
@@ -836,8 +842,10 @@
       "cover": "data/covers/en-ti-esperamos.jpg",
       "lyrics": "",
       "createdAt": "2026-12-01T17:00:00.000Z",
-      "updatedAt": "2026-12-20T18:00:00.000Z",
-      "chords": "https://drive.google.com/file/d/1nd8uog51C-aJnAo34y_J8MPuQR39cYXI/view?usp=drivesdk"
+      "updatedAt": "2026-12-20T21:00:00.000Z",
+      "chords": "https://drive.google.com/file/d/1nd8uog51C-aJnAo34y_J8MPuQR39cYXI/view?usp=drivesdk",
+      "spotify": "https://open.spotify.com/track/2cYclganXYYKdZnqqYZn9l",
+      "youtube": "https://www.youtube.com/watch?v=SON083FHyvs"
     },
     "s_ante-el-trono-celestial": {
       "title": "Ante el trono celestial",
@@ -957,13 +965,15 @@
       "cover": "data/covers/vivir-es-cristo.jpg",
       "chords": "https://drive.google.com/file/d/13KbCI7pAmn2FuNhAk7kR2n4qwlhLKIOu/view?usp=drivesdk",
       "createdAt": "2026-12-20T18:00:00.000Z",
-      "updatedAt": "2026-12-20T18:00:00.000Z"
+      "updatedAt": "2026-12-20T21:00:00.000Z",
+      "spotify": "https://open.spotify.com/track/5M7fqqthl1bUDwvzk7d3ih",
+      "youtube": "https://www.youtube.com/watch?v=MwKJx1sSbdo"
     },
     "s_gloria-en-las-alturas": {
       "title": "Gloria en las alturas",
       "artist": "Jonathan & Sarah Jerez",
       "key": "C",
-      "bpm": null,
+      "bpm": 141,
       "timeSig": "4/4",
       "themes": [
         "Navidad",
@@ -972,10 +982,13 @@
         "gloria a Dios"
       ],
       "lyrics": "",
-      "notes": "Tono Do (SongBPM y Cifra Club). Tempo SIN CONFIRMAR: SongBPM da 59 (o 118 a doble tiempo) y Chordify mide hasta 158-176 según la grabación. No confundir con \"Gloria a Dios en las alturas\", otra canción de los Jerez en Fa. Temas deducidos del título.",
+      "notes": "Sencillo navideño de Jonathan & Sarah Jerez (2017). Tono Do, confirmado con la hoja de acordes del equipo. 141 bpm según el análisis de Spotify (otras fuentes dan 59/118 o más de 150). No confundir con \"Gloria a Dios en las alturas\", otra canción de los Jerez en Fa.",
       "link": "https://songbpm.com/@jonathan-sarah-jerez/gloria-en-las-alturas",
       "createdAt": "2026-12-20T18:00:00.000Z",
-      "updatedAt": "2026-12-20T18:00:00.000Z"
+      "updatedAt": "2026-12-20T21:00:00.000Z",
+      "spotify": "https://open.spotify.com/track/0MS529o5WUhn0kp3a4rZBk",
+      "youtube": "https://www.youtube.com/watch?v=vIPr8qG13e8",
+      "chords": "https://drive.google.com/file/d/1iYDsiEmI2IbI20kYdV4nem8On8OSHhFF/view?usp=drivesdk"
     },
     "s_gracias-senor-me-has-tomado": {
       "title": "Gracias Señor (Me has tomado en tus brazos)",
